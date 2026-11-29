@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-22T13:05:59+00:00",
+  "generated_at": "2026-11-29T13:58:39+00:00",
   "user": "biogeek",
   "stats": {
-    "observations": 1664,
-    "species": 1056,
-    "threatened_observations": 92,
-    "research_grade": 825,
+    "observations": 1709,
+    "species": 1083,
+    "threatened_observations": 93,
+    "research_grade": 828,
     "by_group": {
-      "Plantae": 738,
-      "Insecta": 306,
+      "Plantae": 778,
+      "Insecta": 310,
       "Aves": 190,
       "Mammalia": 135,
-      "Reptilia": 58,
+      "Reptilia": 59,
       "Fungi": 55,
       "Animalia": 52,
       "Arachnida": 45,
@@ -29,7 +29,7 @@
       "2023": 115,
       "2024": 495,
       "2025": 460,
-      "2026": 526
+      "2026": 571
     },
     "top_species": [
       {
@@ -301,8 +301,8 @@
       "lat": 51.3858,
       "lng": 4.44335,
       "group": "Amphibia",
-      "common_name": "Alpine Newt",
-      "species": "Mesotriton alpestris"
+      "common_name": null,
+      "species": "Mesotriton alpestris alpestris"
     },
     {
       "lat": 51.3858,
@@ -7938,8 +7938,8 @@
       "lat": -19.18052,
       "lng": 15.91619,
       "group": "Insecta",
-      "common_name": "Ground Beetles",
-      "species": "Carabidae"
+      "common_name": "Rain Beetle",
+      "species": "Pterostichus melanarius"
     },
     {
       "lat": -19.18052,
@@ -8925,8 +8925,8 @@
       "lat": -22.25141,
       "lng": 26.72816,
       "group": "Insecta",
-      "common_name": null,
-      "species": "Abacetus"
+      "common_name": "Ground Beetles",
+      "species": "Carabidae"
     },
     {
       "lat": -22.25141,
@@ -11776,6 +11776,321 @@
       "group": "Arachnida",
       "common_name": null,
       "species": "Anyphops"
+    },
+    {
+      "lat": -34.0431,
+      "lng": 18.36225,
+      "group": "Reptilia",
+      "common_name": "Olive House Snake",
+      "species": "Elaiophis inornatus"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "Sweet scabious",
+      "species": "Sixalix atropurpurea"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Insecta",
+      "common_name": "White-spotted Fruit Chafer",
+      "species": "Mausoleopsis amabilis"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "Small Scabious",
+      "species": "Scabiosa columbaria"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "Cape Scabious",
+      "species": "Scabiosa africana"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "clockweed",
+      "species": "Oenothera lindheimeri"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "China Rose",
+      "species": "Rosa chinensis"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "Pink Trumpet Vine",
+      "species": "Podranea ricasoliana"
+    },
+    {
+      "lat": -33.90084,
+      "lng": 18.71963,
+      "group": "Plantae",
+      "common_name": "Rescue Brome",
+      "species": "Bromus catharticus"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "trailing African daisy",
+      "species": "Dimorphotheca fruticosa"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Insecta",
+      "common_name": "Stripe-eyed Lagoon Fly",
+      "species": "Eristalinus taeniops"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Insecta",
+      "common_name": "Stable Fly",
+      "species": "Stomoxys calcitrans"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "roseleaf sage",
+      "species": "Salvia involucrata"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "Fynbos Wire Grass",
+      "species": "Capeochloa cincta"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "Peruvian Lily",
+      "species": "Alstroemeria aurea"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "clockweed",
+      "species": "Oenothera lindheimeri"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "purple foxglove",
+      "species": "Digitalis purpurea"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "Canterbury-bells",
+      "species": "Campanula medium"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "Anise-scented sage",
+      "species": "Salvia guaranitica"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "China Rose",
+      "species": "Rosa chinensis"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "Bush Thunbergia",
+      "species": "Thunbergia erecta"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71969,
+      "group": "Plantae",
+      "common_name": "mophead hydrangea",
+      "species": "Hydrangea macrophylla"
+    },
+    {
+      "lat": -33.90089,
+      "lng": 18.71965,
+      "group": "Plantae",
+      "common_name": "Peruvian Lily",
+      "species": "Alstroemeria aurea"
+    },
+    {
+      "lat": -33.90089,
+      "lng": 18.71965,
+      "group": "Plantae",
+      "common_name": "sea fig",
+      "species": "Carpobrotus edulis"
+    },
+    {
+      "lat": -33.90089,
+      "lng": 18.71965,
+      "group": "Plantae",
+      "common_name": "garden sage",
+      "species": "Salvia officinalis"
+    },
+    {
+      "lat": -33.90089,
+      "lng": 18.71965,
+      "group": "Plantae",
+      "common_name": "Blue Eryngo",
+      "species": "Eryngium planum"
+    },
+    {
+      "lat": -33.90089,
+      "lng": 18.71965,
+      "group": "Plantae",
+      "common_name": "Seashore vervain",
+      "species": "Verbena litoralis"
+    },
+    {
+      "lat": -33.90079,
+      "lng": 18.71966,
+      "group": "Plantae",
+      "common_name": "Rough blue sage",
+      "species": "Salvia chamelaeagnea"
+    },
+    {
+      "lat": -33.90079,
+      "lng": 18.71966,
+      "group": "Plantae",
+      "common_name": "common reed",
+      "species": "Phragmites australis"
+    },
+    {
+      "lat": -33.90079,
+      "lng": 18.71966,
+      "group": "Plantae",
+      "common_name": "oxeye daisy",
+      "species": "Leucanthemum vulgare"
+    },
+    {
+      "lat": -33.90052,
+      "lng": 18.71966,
+      "group": "Plantae",
+      "common_name": "common soapwort",
+      "species": "Saponaria officinalis"
+    },
+    {
+      "lat": -33.90052,
+      "lng": 18.71966,
+      "group": "Plantae",
+      "common_name": "Sweet William Catchfly",
+      "species": "Atocion armeria"
+    },
+    {
+      "lat": -33.90074,
+      "lng": 18.71987,
+      "group": "Plantae",
+      "common_name": "Crisp Tulp",
+      "species": "Moraea gawleri"
+    },
+    {
+      "lat": -33.90074,
+      "lng": 18.71987,
+      "group": "Plantae",
+      "common_name": "purpletop vervain",
+      "species": "Verbena bonariensis"
+    },
+    {
+      "lat": -33.90074,
+      "lng": 18.71987,
+      "group": "Plantae",
+      "common_name": "Guernsey Lily",
+      "species": "Nerine sarniensis"
+    },
+    {
+      "lat": -33.90074,
+      "lng": 18.71987,
+      "group": "Plantae",
+      "common_name": "Snapdragon",
+      "species": "Antirrhinum majus"
+    },
+    {
+      "lat": -33.90074,
+      "lng": 18.71987,
+      "group": "Plantae",
+      "common_name": "Cape Scabious",
+      "species": "Scabiosa africana"
+    },
+    {
+      "lat": -33.9,
+      "lng": 18.71978,
+      "group": "Plantae",
+      "common_name": "Red water lily",
+      "species": "Nymphaea rubra"
+    },
+    {
+      "lat": -33.9,
+      "lng": 18.71978,
+      "group": "Plantae",
+      "common_name": "sea fig",
+      "species": "Carpobrotus edulis"
+    },
+    {
+      "lat": -33.9,
+      "lng": 18.71978,
+      "group": "Plantae",
+      "common_name": "Day Waterlily",
+      "species": "Nymphaea nouchali"
+    },
+    {
+      "lat": -33.9,
+      "lng": 18.71978,
+      "group": "Plantae",
+      "common_name": "Fig Sedge",
+      "species": "Cyperus dives"
+    },
+    {
+      "lat": -33.9,
+      "lng": 18.71978,
+      "group": "Plantae",
+      "common_name": "woolly hedgenettle",
+      "species": "Stachys byzantina"
+    },
+    {
+      "lat": -33.90028,
+      "lng": 18.7197,
+      "group": "Plantae",
+      "common_name": "wild carrot",
+      "species": "Daucus carota"
+    },
+    {
+      "lat": -33.90028,
+      "lng": 18.7197,
+      "group": "Plantae",
+      "common_name": "Chinese silver grass",
+      "species": "Miscanthus sinensis"
+    },
+    {
+      "lat": -33.90087,
+      "lng": 18.71966,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Dictyla nassata"
     },
     {
       "lat": -34.04062,
