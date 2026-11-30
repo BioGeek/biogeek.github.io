@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-23T17:46:04+00:00",
+  "generated_at": "2026-11-30T18:49:28+00:00",
   "orcid": "0000-0003-4480-5567",
-  "cited_by_count": 144,
+  "cited_by_count": 154,
   "works_count": 26,
   "h_index": 5,
   "i10_index": 3,
@@ -22,25 +22,25 @@
       "year": 2023,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 1
+      "cited_by_count": 0
     },
     {
       "year": 2024,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 13
+      "cited_by_count": 14
     },
     {
       "year": 2025,
       "works_count": 5,
       "oa_works_count": 5,
-      "cited_by_count": 39
+      "cited_by_count": 45
     },
     {
       "year": 2026,
       "works_count": 15,
       "oa_works_count": 15,
-      "cited_by_count": 91
+      "cited_by_count": 95
     }
   ],
   "works": [
@@ -48,13 +48,13 @@
       "title": "InstaNovo enables diffusion-powered de novo peptide sequencing in large-scale proteomics experiments",
       "year": 2025,
       "doi": "https://doi.org/10.1038/s42256-025-01019-5",
-      "cited_by_count": 73
+      "cited_by_count": 74
     },
     {
       "title": "De novo peptide sequencing with InstaNovo: Accurate, database-free peptide identification for large scale proteomics experiments",
       "year": 2023,
       "doi": "https://doi.org/10.1101/2023.08.30.555055",
-      "cited_by_count": 27
+      "cited_by_count": 36
     },
     {
       "title": "Open-Source and FAIR Research Software for Proteomics",
@@ -66,7 +66,7 @@
       "title": "InstaNovo-P: a de novo peptide sequencing model for phosphoproteomics",
       "year": 2026,
       "doi": "https://doi.org/10.1038/s41467-026-75138-x",
-      "cited_by_count": 5
+      "cited_by_count": 6
     },
     {
       "title": "Learning from tandem mass spectra at scale with a self-supervised foundation model for proteomics",
