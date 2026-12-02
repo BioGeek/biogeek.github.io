@@ -2,8 +2,9 @@ name: Update Advent of Code stats
 
 on:
   schedule:
-    # Daily at 06:00 UTC during December (AoC season; puzzles unlock 05:00 UTC)
-    - cron: "0 6 * 12 *"
+    # Daily at 06:17 UTC during December (AoC season; puzzles unlock 05:00 UTC).
+    # Off the hour on purpose: GitHub drops scheduled runs at :00 when busy.
+    - cron: "17 6 * 12 *"
     # Otherwise on the 1st of each month, January–November, at 06:00 UTC
     - cron: "0 6 1 1-11 *"
   workflow_dispatch: {} # manual "Run workflow" button in the Actions tab
