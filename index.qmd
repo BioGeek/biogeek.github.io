@@ -785,6 +785,8 @@ Trained and mentored researchers and data scientists in scientific Python (NumPy
       <thead><tr><th>Year</th><th>Days</th><th>Stars</th></tr></thead>
       <tbody>
       <!-- AOC:ROWS:START -->
+      <tr><td>2026</td><td><img src="https://img.shields.io/badge/days_completed-1-0b5e54" alt="1 days completed"></td><td><img src="https://img.shields.io/badge/stars_%E2%AD%90-2-0b5e54" alt="2 stars"></td></tr>
+      <tr><td>2025</td><td><img src="https://img.shields.io/badge/days_completed-2-0b5e54" alt="2 days completed"></td><td><img src="https://img.shields.io/badge/stars_%E2%AD%90-5-0b5e54" alt="5 stars"></td></tr>
       <tr><td>2024</td><td><img src="https://img.shields.io/badge/days_completed-5-0b5e54" alt="5 days completed"></td><td><img src="https://img.shields.io/badge/stars_%E2%AD%90-10-0b5e54" alt="10 stars"></td></tr>
       <tr><td>2023</td><td><img src="https://img.shields.io/badge/days_completed-2-0b5e54" alt="2 days completed"></td><td><img src="https://img.shields.io/badge/stars_%E2%AD%90-5-0b5e54" alt="5 stars"></td></tr>
       <tr><td>2022</td><td><img src="https://img.shields.io/badge/days_completed-6-0b5e54" alt="6 days completed"></td><td><img src="https://img.shields.io/badge/stars_%E2%AD%90-12-0b5e54" alt="12 stars"></td></tr>
@@ -801,7 +803,7 @@ Trained and mentored researchers and data scientists in scientific Python (NumPy
   </div>
   <div class="pub-body">
     <div class="pub-title">Advent of Code</div>
-    <p>My solutions to <a href="https://adventofcode.com/">Advent of Code</a>, the annual December programming-puzzle event (<!-- AOC:SUMMARY:START -->156 stars across 2015–2024<!-- AOC:SUMMARY:END -->).</p>
+    <p>My solutions to <a href="https://adventofcode.com/">Advent of Code</a>, the annual December programming-puzzle event (<!-- AOC:SUMMARY:START -->163 stars across 2015–2026<!-- AOC:SUMMARY:END -->).</p>
     <div class="pub-badges">
       <a class="badge-primary" href="https://github.com/BioGeek/adventofcode"><i class="bi bi-github"></i> Code</a>
     </div>
