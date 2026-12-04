@@ -12479,6 +12479,28 @@
     ],
     "total_elevation_gain": 34.8
   },
+  "21218146437": {
+    "_weather": {
+      "cat": "rain",
+      "precip": 0.1,
+      "temp": 21.1
+    },
+    "distance": 11168.9,
+    "id": 21218146437,
+    "map": {
+      "summary_polyline": "zdxnEacboBo@sB_@u@Mq@iAoB]kAI_AYk@@QKSa@qBC[RoBGQ?WGU@m@GWDo@Ko@?SQa@QgAK[Hm@WyAL[LcA?q@EkAK_@SOPcAISBSFSNQGe@d@w@BOf@i@H_@C[L{@d@EFSDcATg@h@o@@U?PLHNBFEJF`@E`@\\J?XWDDXAV`@`@TRTFTRNP@AJLJDCFb@Vb@H@ZTNUBDDINK@a@LUl@[LMh@ZPAFFHI\\Jx@~CD`AFb@J\\@^Pr@LT`Ar@JRZNBNXTxAp@hCf@t@f@z@dCp@rC~@jCfAfFFt@CbAPl@GhAJjBRTPBRTa@n@Yv@g@r@LAlAu@zA_BfAe@F?Pa@JaATq@CGZ[hAeCn@u@Nk@ZUPs@@a@P_@Jo@r@cAp@k@T]Le@RKHQtAoAl@q@?Or@_AN[?UVu@t@aA?OhAkBH_@Z]N[XuAXy@hAgBDBg@ORCDUp@gADc@FODqAYs@N_@PO\\IJKd@yBCKF]d@c@Ta@P?DVTNDECE@Pb@h@HTHAn@\\\\MJBTTGHUDNHX`@l@FYXUDi@CNLfA`@AFSJs@Cl@XFDADkA?QIi@k@_@AKGHRJA@JI?FN[Le@KJF@HSh@L?LKJDG\\BDGP@dAT^BPt@pABLZRdAhBVRUrAAb@\\rA@RUhAk@bAYBy@G_@U{@cA[XUb@o@\\Sh@?j@Yf@Ij@W^m@VBl@I\\F|AEXJt@Bt@Kh@m@lBoBdBy@ZS@YPc@`A{@rAi@^k@TKX]`@u@f@g@~@{BbCa@t@cBlBg@fAOD[b@DHZ?\\OvAeArAMd@SlEaArAw@t@CTD\\R`@Bf@It@]TDVd@XXT?PGvAsAjAk@^Iv@?JTGZQNIPgAz@[b@w@bCWd@g@VsAR]Pi@|@a@RYGy@s@e@Kg@Hc@N_Af@w@Bu@LiCrBcBz@}Bb@g@R_CV[Ts@|@]JyDX{Bh@e@ZWl@Ab@RdBSd@]PiBMiAQq@UCLJH@L^LHGMNA^MTTdAB`@IdA_@vB]rAe@nAk@zBi@nEa@fB]pEKfD?lDNbFn@`FlAfFZxANnALdCOz@?VRt@pCbDnCtDz@z@dFpDhBbAn@PtBBvK_Av@Yr@mAX_BZi@f@gB^Sf@@"
+    },
+    "moving_time": 6370,
+    "name": "Morning Trail Run",
+    "sport_type": "TrailRun",
+    "start_date": "2026-11-27T08:43:48Z",
+    "start_date_local": "2026-11-27T10:43:48Z",
+    "start_latlng": [
+      -34.043819,
+      18.366094
+    ],
+    "total_elevation_gain": 464.0
+  },
   "2130442127": {
     "_weather": {
       "cat": "clear",
