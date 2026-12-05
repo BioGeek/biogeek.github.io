@@ -12501,6 +12501,50 @@
     ],
     "total_elevation_gain": 464.0
   },
+  "21234717426": {
+    "_weather": {
+      "cat": "cloudy",
+      "precip": 0.0,
+      "temp": 16.6
+    },
+    "distance": 16672.9,
+    "id": 21234717426,
+    "map": {
+      "summary_polyline": "jvwnEkewvBh@N_A]SNgA@uA\\{@EaDkBs@y@u@YSkA_@EBaAg@[Q@G{@aBVeB}@IsBRo@YgAEsB^wGh@kAvAiBl@kAv@eDk@{AFiAk@iBEiCq@{EWoFu@yB]k@KZNZ?j@Jb@@x@P~AMpA[bACb@T|ALb@_AfDeB`B_BRu@_@wBqBu@Gq@Y@O\\Yz@uANk@Ui@CsA[iDB]i@kBuA}Dc@qDm@wCO_FBw@eAiJL{CoAuHWmD@e@bA{FCG]ZFF?Q\\[Ho@BgCMcDF]V_@@oBaA}C_CyBqAcDAUNyGb@mDl@qCHqA[yAq@_AM{@Pk@HcA\\_A^oB@i@v@{EG_AJcBIaCTuDn@{FCmBOSm@Q_Dg@c@e@iBaAgAkAMw@Mc@JZa@mAn@aC@u@u@Pm@Cj@}BOGWJ[A?Ir@aBiAXUIQuDqA_Cm@iCs@gAkAiAg@gAa@{BgAuDB{@X]UqAJyAg@iAGy@mByCyAq@aBaBOa@QaCJa@b@c@EIWCZ}@[e@i@k@e@gBEsBNcCo@eB_Bq@iAK[Q[qC?uBr@_CMa@C}Ah@qA`@i@ZODc@OPUUJSCIHAGNFDGIBDZu@a@PUZTMANK?@K?TRUAP@OBJGGARPQYL?LH@BUGDEMB@BPBKOGDFG?@JHT\\Bq@p@{@jB?h@HrAq@rC@nB^rB\\^l@@bBz@ZbA\\t@ClFRZN`Al@bATXS|@T?@R[ZMz@PfBPb@x@h@`@j@bB~@fBlCj@vCMfARzAQVAVHlAz@nCZrBn@dAvArAd@lAl@nCx@`Aj@tCIrAZ?GHFTZZCVh@APBKlAQn@xAICvAg@`Bd@jAD\\^r@bBtA`ClAbC`@d@VHVB~Ac@hD_@xFCrIiAzHcAvEZz@n@~@R`Ay@zFk@pF?zD^xBzAzBx@l@d@r@\\z@VpAIHHj@Cd@_@pAJ~AMxGy@~DKvAT~CjAxHItD`AxH?`BDhDvA|IdBjFb@nDPj@MCTrAJvBi@v@aAdBhA`@n@Lt@|@dBhAhB]fAmAf@gAXsB]cCZkALmBKyCUsBLCZ\\`AnCZ`Hp@fEB`C^hACvAVh@Hj@_@bC[~@mBhBo@lAc@vK^dBUv@BlAPf@jAZ`@\\XhAEr@Y@ALV\\zAb@dAShARhBpBvAp@pBNdCS"
+    },
+    "moving_time": 8736,
+    "name": "Morning Trail Run",
+    "sport_type": "TrailRun",
+    "start_date": "2026-12-05T06:28:31Z",
+    "start_date_local": "2026-12-05T08:28:31Z",
+    "start_latlng": [
+      -34.041491,
+      19.620862
+    ],
+    "total_elevation_gain": 766.4
+  },
+  "21234769781": {
+    "_weather": {
+      "cat": "cloudy",
+      "precip": 0.0,
+      "temp": 16.6
+    },
+    "distance": 17861.7,
+    "id": 21234769781,
+    "map": {
+      "summary_polyline": "xvwnEqewvBM?l@`@iAg@AXcA@cAVeBKuAs@qBsBs@WSiAs@MJ?Bq@_@e@W?C_AiB\\gB}@CwBZi@c@eA?{B`@wGdDwFz@mDg@}@BkBm@mBBqBo@mDYqGiAiDSQML\\lCFvCKlA_@zAb@vBg@fC]r@gAdAmBd@gDqCqBk@L_@^QX}@d@i@@WQg@GgCUmC[}AiBuFgAoGUuFF}@cAuINwBEaAcA}FH][s@ImBAu@dA}F?OUHS^XYRu@H_FOoADm@\\_@BaBgAkDkBaBiBoERsGnAyHJaBMy@kAiBIi@hAgFZkBh@yDAoBBqEd@uGb@}CEkBUUoDk@{CkBsAwAUq@[wAf@}AJ}A{@^o@Gr@aCQOSRg@D|@uB]Cy@h@WSVmA[eBe@kAw@aAQwA_@w@_@o@qAiAOu@a@g@KsAk@oAa@kBA_AXg@EHO_BJuAc@_AIkAeBoCiB}@k@y@u@o@WsCHa@^[AS]G^u@cAqAi@eBCeCLkBy@uBsAm@}@Ec@U_@kC@}Bn@}BMyA@}@|AsBFYBHc@KEMFSHJGWNPO@@IJCKPT?S?CP`@Pq@n@}@pBLpAq@lDD~BXxB^\\|@?fB~@f@`BDj@QtBFdBZTRlAd@\\Xl@]x@\\BBJu@v@XrCnBxBAKl@d@j@NnB`DLnA^hASdAZ~A]RRhBnAxD@|@v@tAjBvBr@|C`@\\f@jAb@fDCl@X?K??Lf@n@M@LBMNbAEg@dCfBM{@xDj@nA?KP`A~@|@bDzBdC\\z@XLV?dBi@dE_@jFDvFIlBkApHaAxDBXrAnBJv@{AfLKtGnAjDlBdBzAhEKE?tA_@pAN`BOrG_@tAa@xCA`AVfDdArFBfAMjC\\fBf@fFFpGpAdIzBtGI@Nd@\\lD@rATlACT_@Tw@zAQH?ZbB\\~BzBv@VbB]pAiA^}@\\aCa@oBd@yADyCSoCW{@PYP?`@pAGHTVd@jBP`Fj@xC@~Cj@fBE|Ad@~@{@jD}@`BgBpC[jEAlD\\lBYv@NbBhB|@V\\FhB[DGXrBv@tAU`AV|B~BxAf@|AFlAWt@BPSV@RTg@OQNh@d@Dd@g@|E?pAa@lHD`@dFhA`DfA~C`BpCrBtFfHxBlExA`EpGbJHZMPFG"
+    },
+    "moving_time": 8094,
+    "name": "Morning Trail Run",
+    "sport_type": "TrailRun",
+    "start_date": "2026-12-05T06:23:56Z",
+    "start_date_local": "2026-12-05T08:23:56Z",
+    "start_latlng": [
+      -34.041565,
+      19.620894
+    ],
+    "total_elevation_gain": 819.9
+  },
   "2130442127": {
     "_weather": {
       "cat": "clear",
