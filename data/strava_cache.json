@@ -12545,6 +12545,28 @@
     ],
     "total_elevation_gain": 819.9
   },
+  "21245521274": {
+    "_weather": {
+      "cat": "clear",
+      "precip": 0.0,
+      "temp": 19.1
+    },
+    "distance": 6052.4,
+    "id": 21245521274,
+    "map": {
+      "summary_polyline": "xvcoEiccwBFIk@]E[ASD{AJYAk@BIVWBM?UGs@Qi@@Gf@I@AAKQg@kBoC{@{@eAoAe@a@sBsB]a@Wc@Si@UsBIgD@yDAm@I]Co@CeEEm@M}@@uANcCJi@Fm@V_ARaBHe@n@}BTe@xB{Cf@[`AeA`@qAR_Af@{@l@QFYVUHQ?IECDME\\MRGRBLFDZ@l@C^G\\ApBDf@L`Ad@j@Jb@K^Qz@U`@Ir@Y|@Md@Ed@K^S^J@DI@CCA@LADBZUl@m@b@]l@Kl@Ed@S|@s@|@k@h@m@\\]TOb@Vv@dATh@\\f@J@^Ql@g@b@ShA[\\Wb@IPHR\\X~AP~ACb@aAh@kAf@}EnCoAh@uDxB}BdAa@TW^Y~AEj@_@bCa@vEOh@YxAMjBS~ADz@Eh@c@lAQz@[|@G`@c@hAeAbEeBnGYpA@R`@bC`AjFbASfAW~AOt@QrEu@dAMH@Nj@?l@HhAGr@Bp@LrA@`@Hl@Od@IHcAp@q@f@SHYBU?w@MiAXQH_@DeABqCSkBWg@DO?UE]?SNQTs@d@i@j@UHIH?~ACl@EHu@d@aAv@e@Bg@Ac@Dg@?ICCa@DmB"
+    },
+    "moving_time": 2152,
+    "name": "Morning Trail Run",
+    "sport_type": "TrailRun",
+    "start_date": "2026-12-06T06:08:22Z",
+    "start_date_local": "2026-12-06T08:08:22Z",
+    "start_latlng": [
+      -34.103007,
+      19.68197
+    ],
+    "total_elevation_gain": 64.0
+  },
   "2130442127": {
     "_weather": {
       "cat": "clear",
