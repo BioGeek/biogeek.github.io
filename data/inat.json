@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T13:58:39+00:00",
+  "generated_at": "2026-12-06T14:12:39+00:00",
   "user": "biogeek",
   "stats": {
-    "observations": 1709,
-    "species": 1083,
+    "observations": 1711,
+    "species": 1085,
     "threatened_observations": 93,
-    "research_grade": 828,
+    "research_grade": 831,
     "by_group": {
       "Plantae": 778,
-      "Insecta": 310,
+      "Insecta": 312,
       "Aves": 190,
       "Mammalia": 135,
       "Reptilia": 59,
@@ -29,7 +29,7 @@
       "2023": 115,
       "2024": 495,
       "2025": 460,
-      "2026": 571
+      "2026": 573
     },
     "top_species": [
       {
@@ -198,20 +198,6 @@
       "iucn": null
     },
     {
-      "id": 324823211,
-      "species": "Messor capensis",
-      "common_name": "Cape Harvester Ant",
-      "group": "Insecta",
-      "observed_on": "2025-11-04",
-      "place": "Mainstream, Scott Estate, Cape Town, 7806, South Africa",
-      "quality_grade": "needs_id",
-      "faves": 1,
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588006083/large.jpg",
-      "uri": "https://www.inaturalist.org/observations/324823211",
-      "conservation_status": null,
-      "iucn": null
-    },
-    {
       "id": 332198940,
       "species": "Panthera leo melanochaita",
       "common_name": "Southern Lion",
@@ -222,6 +208,20 @@
       "faves": 1,
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/602820219/large.jpg",
       "uri": "https://www.inaturalist.org/observations/332198940",
+      "conservation_status": null,
+      "iucn": null
+    },
+    {
+      "id": 324823211,
+      "species": "Messor capensis",
+      "common_name": "Cape Harvester Ant",
+      "group": "Insecta",
+      "observed_on": "2025-11-04",
+      "place": "Mainstream, Scott Estate, Cape Town, 7806, South Africa",
+      "quality_grade": "needs_id",
+      "faves": 1,
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588006083/large.jpg",
+      "uri": "https://www.inaturalist.org/observations/324823211",
       "conservation_status": null,
       "iucn": null
     },
@@ -4067,7 +4067,7 @@
       "lat": -32.80477,
       "lng": 17.89821,
       "group": "Mollusca",
-      "common_name": "Pustular Triton Snail",
+      "common_name": "Pustular Triton",
       "species": "Argobuccinum pustulosum"
     },
     {
@@ -7770,14 +7770,14 @@
       "lat": -26.43367,
       "lng": 20.62999,
       "group": "Aves",
-      "common_name": "Northern Black Korhaan",
+      "common_name": "White-quilled Bustard",
       "species": "Afrotis afraoides"
     },
     {
       "lat": -26.43367,
       "lng": 20.62999,
       "group": "Aves",
-      "common_name": "Northern Black Korhaan",
+      "common_name": "White-quilled Bustard",
       "species": "Afrotis afraoides"
     },
     {
@@ -12005,8 +12005,8 @@
       "lat": -33.90074,
       "lng": 18.71987,
       "group": "Plantae",
-      "common_name": "Crisp Tulp",
-      "species": "Moraea gawleri"
+      "common_name": "Naked Mexicanhat",
+      "species": "Ratibida peduncularis"
     },
     {
       "lat": -33.90074,
@@ -12090,7 +12090,21 @@
       "lng": 18.71966,
       "group": "Insecta",
       "common_name": null,
-      "species": "Dictyla nassata"
+      "species": "Dictyla"
+    },
+    {
+      "lat": -34.04356,
+      "lng": 18.36189,
+      "group": "Insecta",
+      "common_name": "Tortricine Leafroller Moths",
+      "species": "Tortricinae"
+    },
+    {
+      "lat": -34.04361,
+      "lng": 18.36196,
+      "group": "Insecta",
+      "common_name": "Detritus Moth",
+      "species": "Opogona omoscopa"
     },
     {
       "lat": -34.04062,
