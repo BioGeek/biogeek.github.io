@@ -21,16 +21,16 @@ benchmark  InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank
 training   InstaNovo v1.2.0 (the current model) is trained on ~63 million spectra
 
     The current model is the newest `instanovo-vX.Y.Z` transformer in the PUBLIC
-    model registry, instanovo/models.json on instadeepai/InstaNovo main. Its
-    training-set size is read from that entry's `training_spectra` field when the
-    registry carries one; until it does, from data/instanovo_training_sizes.json,
-    kept by hand. Nothing private is read.
+    checkpoint registry, instanovo/models.json on instadeepai/InstaNovo main. That
+    file only lists where each checkpoint lives, so the training-set size comes from
+    data/instanovo_training_sizes.json, kept by hand and updated at each release.
+    Nothing private is read.
 
 Guards (the script writes what it safely can, then exits non-zero, failing CI):
   exit 2  InstaNovo fell below third: a claim that turned from a strength into a
           weakness needs a person, not a cron job, to decide what the CV says.
   exit 3  a newer model was released and its training-set size is unknown: add it
-          to data/instanovo_training_sizes.json (or to models.json upstream).
+          to data/instanovo_training_sizes.json.
 
 Output: data/instanovo_facts.json (the numbers, the phrases, and the regex that
 finds each phrase, which ai-job-search's check_cv_facts.py reuses), plus every
@@ -151,10 +151,8 @@ def training(models: dict, sizes: dict) -> dict:
         if m:
             current[m.group(1)] = entry
     version = max(current, key=version_tuple)
-    entry = current[version]
-    spectra, source = entry.get("training_spectra"), "instanovo/models.json"
-    if spectra is None and version in sizes:
-        spectra, source = sizes[version]["spectra"], sizes[version]["source"]
+    known = sizes.get(version, {})
+    spectra, source = known.get("spectra"), known.get("source")
     out = {"version": version, "registry": MODELS_URL, "spectra": spectra, "source": source}
     if spectra:
         out["phrase"] = PHRASES["training"].format(
@@ -226,8 +224,7 @@ def main() -> int:
               "rewritten; decide by hand what the CV and site should say.", file=sys.stderr)
     if "phrase" not in t:
         print(f"REFUSED (training): model v{t['version']} is the newest in the public registry but its "
-              f"training-set size is unknown. Add it to {SIZES_JSON} (or a `training_spectra` field "
-              "to models.json upstream); the old phrase was left alone.", file=sys.stderr)
+              f"training-set size is unknown. Add it to {SIZES_JSON}; the old phrase was left alone.", file=sys.stderr)
     return status
 
 

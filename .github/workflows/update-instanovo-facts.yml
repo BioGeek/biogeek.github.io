@@ -6,7 +6,7 @@ name: Update InstaNovo facts
 # quote both as generated phrases, and scripts/update_instanovo_facts.py rewrites
 # them: the standing from the awesome list's denovo.db (reproducing its "Rank
 # across every dataset" chart), the model version from InstaNovo's public
-# instanovo/models.json.
+# instanovo/models.json, and its training-set size from data/instanovo_training_sizes.json.
 #
 # Triggers:
 #   * repository_dispatch, sent by the awesome list's refresh-benchmarks workflow
