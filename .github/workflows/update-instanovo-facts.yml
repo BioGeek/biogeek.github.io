@@ -1,0 +1,137 @@
+name: Update InstaNovo facts
+
+# Two InstaNovo numbers move on their own: its standing on the LIVING
+# denovo_benchmarks (tools and datasets get added), and the training-set size of
+# the current model (each release trains on more spectra). The CV and the homepage
+# quote both as generated phrases, and scripts/update_instanovo_facts.py rewrites
+# them: the standing from the awesome list's denovo.db (reproducing its "Rank
+# across every dataset" chart), the model version from InstaNovo's public
+# instanovo/models.json.
+#
+# Triggers:
+#   * repository_dispatch, sent by the awesome list's refresh-benchmarks workflow
+#     right after it commits new benchmark data (needs its SITE_DISPATCH_TOKEN);
+#   * weekly on Tuesday as the fallback, the day after that Monday refresh;
+#   * the manual button.
+#
+# The script fails this run (exit 2) if InstaNovo drops out of the top three, and
+# (exit 3) when a new model is released whose training-set size is not yet known:
+# add it to data/instanovo_training_sizes.json. In both cases the affected phrase
+# is left alone and a person decides; whatever else changed is still committed.
+
+on:
+  repository_dispatch:
+    types: [benchmarks-refreshed]
+  schedule:
+    - cron: "17 7 * * 2" # Tuesdays 07:17 UTC, off the full hour
+  workflow_dispatch: {}
+
+permissions:
+  contents: write # commit the standing, the CV YAML + PDF, and index.qmd
+  pages: write
+  id-token: write
+
+# Shared with publish + the other auto-update workflows so renders/deploys/pushes never race.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Recompute the facts and rewrite the phrases
+        id: facts
+        run: |
+          set +e
+          uv run python scripts/update_instanovo_facts.py
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Re-render the CV PDF if its YAML changed
+        run: |
+          if ! git diff --quiet -- Jeroen_Van_Goey_CV.yaml; then
+            uv run make cv
+          fi
+
+      - name: Commit and push if anything changed
+        id: changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "InstaNovo facts unchanged."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add data/instanovo_facts.json Jeroen_Van_Goey_CV.yaml index.qmd files/jeroen-van-goey-cv.pdf
+          # The JSON also records upstream's commit, which can move without the
+          # phrase moving; deploy only when visible text changed.
+          if git diff --cached --quiet -- Jeroen_Van_Goey_CV.yaml index.qmd; then
+            echo "visible=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "visible=true" >> "$GITHUB_OUTPUT"
+          fi
+          git commit -m "chore: update InstaNovo facts (benchmark standing, current model)"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && break
+            echo "push attempt $attempt failed; retrying"; sleep 5
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # A GITHUB_TOKEN push does not re-trigger publish.yml, so deploy here when
+      # the visible text changed. Mirror publish.yml's manual tar so
+      # docs/.well-known/ survives (actions/upload-pages-artifact strips dot-dirs).
+      - uses: quarto-dev/quarto-actions/setup@v2
+        if: steps.changes.outputs.visible == 'true'
+        with:
+          version: 1.9.38
+
+      - name: Render
+        if: steps.changes.outputs.visible == 'true'
+        run: uv run quarto render
+
+      - uses: actions/configure-pages@v6
+        if: steps.changes.outputs.visible == 'true'
+
+      - name: Archive Pages artifact (keep dot-dirs like .well-known)
+        if: steps.changes.outputs.visible == 'true'
+        run: |
+          tar \
+            --dereference --hard-dereference \
+            --directory docs \
+            -cvf "$RUNNER_TEMP/artifact.tar" \
+            --exclude=.git \
+            --exclude=.github \
+            .
+
+      - uses: actions/upload-artifact@v4
+        if: steps.changes.outputs.visible == 'true'
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+
+      - id: deploy
+        if: steps.changes.outputs.visible == 'true'
+        uses: actions/deploy-pages@v5
+
+      # Last, so a refusal still lets the rest of the update land and deploy.
+      - name: Fail if a phrase needs a person
+        if: steps.facts.outputs.status != '0'
+        run: |
+          echo "::error::update_instanovo_facts.py exited ${{ steps.facts.outputs.status }}: 2 = InstaNovo left the top three; 3 = a new model's training-set size is unknown (add it to data/instanovo_training_sizes.json)."
+          exit 1

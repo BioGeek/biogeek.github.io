@@ -1,9 +1,9 @@
 ---
 title: "Jeroen Van Goey"
 subtitle: "Staff Research Engineer & Team Lead, Machine Learning for Biology"
-pagetitle: "Jeroen Van Goey - Staff Research Engineer, Machine Learning for Biology"
+pagetitle: "Jeroen Van Goey - Staff Research Engineer & Team Lead, Machine Learning for Biology"
 description-meta: "Staff Research Engineer, Machine Learning · BioAI Team Lead. Generative models for biology: de novo peptide sequencing, proteomics, personalized cancer vaccines."
-image: images/og-image-v2.jpg
+image: images/og-image-v3.jpg
 # Quarto feeds `subtitle` into og:description, which would just repeat `pagetitle`
 # on a social card; an explicit open-graph block overrides it.
 open-graph:
@@ -65,8 +65,8 @@ I build and ship machine-learning systems for science. My main application is *d
 </div>
 
 <ul class="proof">
-  <li><strong>Independently validated:</strong> top-ranked across an external benchmark of 17 <i>de novo</i> sequencing tools on 83 datasets.</li>
-  <li><strong>Built for scale:</strong> distributed training on large public datasets (~63 million spectra) curated with automated LLM labelling.</li>
+  <li><strong>Benchmarked in the open:</strong> InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank across 86 datasets in the living denovo_benchmarks (Nov 2026). <a href="https://jeroen.vangoey.be/awesome_de_novo_peptide_sequencing/#rank-across-every-dataset">See the ranking</a>.</li>
+  <li><strong>Built for scale:</strong> distributed training on large public datasets curated with automated LLM labelling; InstaNovo v1.2.0 (the current model) is trained on ~63 million spectra.</li>
 </ul>
 ```
 
@@ -104,11 +104,11 @@ I build and ship machine-learning systems for science. My main application is *d
 
 ```{=html}
 <ul>
-<li data-tags="leadership-people research-ml"><strong>Tech lead and hiring manager</strong> for two cross-disciplinary <strong>ML research teams</strong> of about 5 to 8 people: <em>de novo</em> peptide sequencing (with the Technical University of Denmark) and signal-peptide selection for secretion efficiency (with BioNTech).</li>
-<li data-tags="research-ml engineering-mlops">Set <strong>research direction</strong> and take models <strong>from research to production</strong> (InstaNovo is available to commercial customers on <strong><a href="https://deepchain.bio/sequence-peptideswithout-reference-databases/">DeepChain</a></strong>), balancing scientific rigour with reliable, maintainable engineering.</li>
+<li data-tags="leadership-people research-ml"><strong>Tech lead and hiring manager</strong> for two cross-disciplinary ML research teams of about 5 to 8 people: <em>de novo</em> peptide sequencing (with the Technical University of Denmark) and signal-peptide selection for secretion efficiency (with BioNTech).</li>
+<li data-tags="research-ml engineering-mlops">Set research direction and take models <strong>from research to production</strong> (InstaNovo is available to commercial customers on <strong><a href="https://deepchain.bio/sequence-peptideswithout-reference-databases/">DeepChain</a></strong>), balancing scientific rigour with reliable, maintainable engineering.</li>
 <li data-tags="research-ml">Delivered a <strong>client collaboration with <a href="https://instadeep.com/2024/06/syngenta-and-instadeep-collaborate-to-accelerate-crops-seeds-trait-research-using-ai-large-language-models/">Syngenta</a></strong>, applying <strong>genomic language models</strong> (AgroNT, a Nucleotide Transformer trained on ~10.5 million genomic sequences spanning trillions of base pairs across 48 plant species) to accelerate crop trait research.</li>
-<li data-tags="leadership-people"><strong>Lead the BioAI team</strong> of InstaDeep’s Cape Town office and serve as the office’s <strong>site manager</strong> (an office of about 25 people); responsible for <strong>hiring and growing</strong> the BioAI teams across the Cape Town and Kigali offices.</li>
-<li data-tags="engineering-mlops">Directed the team’s <strong>ML engineering foundations</strong>: scalable, Transformer-based libraries (Python / PyTorch) for large-scale training on InstaDeep’s <a href="https://instadeep.com/2024/10/instadeep-unveils-near-exascale-supercomputer-kyber-boosting-ai-capabilities/"><strong>Kyber</strong></a> (~500 PFLOPs) and EuroHPC’s <a href="https://web.archive.org/web/20260607175948/https://www.bsc.es/marenostrum/marenostrum-5"><strong>MareNostrum 5</strong></a> (260 PFLOPs) supercomputers, and the cloud (AWS, GCP).</li>
+<li data-tags="leadership-people"><strong>Lead the BioAI team</strong> of InstaDeep’s Cape Town office and serve as the office’s <strong>site manager</strong> (an office of about 25 people); responsible for hiring and growing the BioAI teams across the Cape Town and Kigali offices.</li>
+<li data-tags="engineering-mlops">Directed the team’s ML engineering foundations: <strong>scalable, Transformer-based libraries</strong> (Python / PyTorch) for large-scale training on InstaDeep’s <a href="https://instadeep.com/2024/10/instadeep-unveils-near-exascale-supercomputer-kyber-boosting-ai-capabilities/"><strong>Kyber</strong></a> (~500 PFLOPs) and EuroHPC’s <a href="https://web.archive.org/web/20260607175948/https://www.bsc.es/marenostrum/marenostrum-5"><strong>MareNostrum 5</strong></a> (260 PFLOPs) supercomputers, and the cloud (AWS, GCP).</li>
 </ul>
 ```
 :::
@@ -121,8 +121,8 @@ I build and ship machine-learning systems for science. My main application is *d
 
 ```{=html}
 <ul>
-<li data-tags="engineering-mlops">Built a TensorFlow Extended production pipeline (orchestrated with Apache Airflow) training deep-learning models on multispectral images to detect and classify melanoma skin cancers for <a href="https://www.inthepocket.com/work/barco-demetra">Demetra</a>, Barco’s dermatology imaging device.</li>
-<li data-tags="engineering-mlops">Engineered the pipeline with <strong>end-to-end data and model lineage tracking</strong> to deliver the traceability and reproducibility that <strong>regulated medical industries (FDA approval)</strong> require.</li>
+<li data-tags="engineering-mlops">Built a <strong>TensorFlow Extended production pipeline</strong> (orchestrated with Apache Airflow) training deep-learning models on multispectral images to detect and classify melanoma skin cancers for <a href="https://www.inthepocket.com/work/barco-demetra">Demetra</a>, Barco’s dermatology imaging device.</li>
+<li data-tags="engineering-mlops">Engineered the pipeline with <strong>end-to-end data and model lineage tracking</strong> to deliver the traceability and reproducibility that <strong>FDA 510(k) clearance</strong> requires.</li>
 <li data-tags="engineering-mlops">Worked across the research, cloud-backend and mobile/web frontend teams.</li>
 </ul>
 ```
@@ -138,7 +138,7 @@ I build and ship machine-learning systems for science. My main application is *d
 <ul>
 <li data-tags="bioinformatics-domain">Owned the <strong><a href="work/r-python-platforms.qmd">Python/R data-analysis platform</a></strong> used by <strong>480 researchers and data scientists</strong>.</li>
 <li data-tags="research-ml bioinformatics-domain">Sample use case: applying <strong>deep learning</strong> to annotate vascular bundles in wheat <span class="term-tip" tabindex="0" role="note" aria-label="The uppermost internode of a wheat stem, supporting the grain-bearing spike; the vascular bundles visible in its cross-section are linked to grain yield." data-tip="The uppermost internode of a wheat stem, supporting the grain-bearing spike; the vascular bundles visible in its cross-section are linked to grain yield.">peduncle</span> cross-sections (a yield-linked trait) with the model running on the on-premise GPU cluster.</li>
-<li data-tags="leadership-people bioinformatics-domain">Delivered <strong>training</strong> (NumPy, pandas, BioPython, …) and <strong>mentoring</strong> across the company’s internal research community.</li>
+<li data-tags="leadership-people bioinformatics-domain">Delivered training (NumPy, pandas, BioPython, …) and mentoring across the company’s internal research community.</li>
 <li data-tags="bioinformatics-domain">Provided technical support, proactive monitoring and root-cause analysis.</li>
 </ul>
 ```
@@ -146,7 +146,7 @@ I build and ship machine-learning systems for science. My main application is *d
 
 ::: {.experience-entry data-tags="bioinformatics-domain"}
 ### <img width="48" height="48" src="images/icons/bayer.png" class="company-icon" alt=""> [Bayer Crop Science](https://www.bayer.com/)
-**Bioinformatics Researcher & Python Platform Manager**\
+**Bioinformatics Researcher, Manager of the Python & R Platforms**\
 <i class="bi bi-calendar3"></i> _February 2018 – July 2018_\
 <img width="640" height="480" src="images/flags/be.svg" class="flag-icon" alt="Belgium">Zwijnaarde, Belgium\
 Same platform role, prior to acquisition by BASF Agricultural Solutions.
@@ -746,7 +746,7 @@ Trained and mentored researchers and data scientists in scientific Python (NumPy
 <img width="128" height="128" src="images/icons/pytorch.svg" class="company-icon" alt="">PyTorch, TensorFlow / TFX, NumPy, pandas
 
 **MLOps**\
-<img width="128" height="128" src="images/icons/kubernetes.svg" class="company-icon" alt="Kubernetes"><img width="128" height="128" src="images/icons/docker.svg" class="company-icon" alt="Docker">Kubernetes-based ML platforms ([AIchor](https://aichor.ai/)), Docker, CI/CD, workflow orchestration (Airflow, Dagster), experiment tracking (MLflow, Neptune, TensorBoard)
+<img width="128" height="128" src="images/icons/kubernetes.svg" class="company-icon" alt="Kubernetes"><img width="128" height="128" src="images/icons/docker.svg" class="company-icon" alt="Docker">Kubernetes-based ML platform ([AIchor](https://aichor.ai/)), Docker, CI/CD, workflow orchestration (Airflow, Dagster), experiment tracking (MLflow, Neptune, TensorBoard)
 
 **Cloud**\
 <img width="64" height="64" src="images/icons/aws.svg" class="company-icon" alt="AWS"><img width="128" height="128" src="images/icons/googlecloud.svg" class="company-icon" alt="Google Cloud">Buckets, VMs, Cloud Run (AWS, GCP)

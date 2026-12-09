@@ -1,7 +1,7 @@
 # Build commands for the website (Quarto) and the CV (RenderCV).
 # Run `make` (or `make render`) to build both.
 
-.PHONY: render cv site og preview stars inat strava openalex clean hooks
+.PHONY: render cv site og preview stars inat strava openalex instanovo-facts clean hooks
 
 # Build the CV first, then the site, so the deployed site serves the latest CV PDF.
 render: cv site
@@ -16,7 +16,7 @@ cv:
 site:
 	quarto render
 
-# Re-render the Open Graph card (images/og-card.html) to images/og-image-v2.jpg.
+# Re-render the Open Graph card (images/og-card.html) to images/og-image-v3.jpg.
 # The -vN suffix is deliberate: LinkedIn caches the rendered image by URL, so a
 # re-scrape of an unchanged filename keeps serving the old picture (it was still
 # returning a 2026-06 copy after the page itself had updated). When the card's
@@ -34,9 +34,9 @@ og:
 	  --screenshot=/tmp/og-image.png --window-size=1200,800 \
 	  --virtual-time-budget=5000 \
 	  "file://$(CURDIR)/images/og-card.html"
-	convert /tmp/og-image.png -crop 1200x630+0+0 +repage -quality 92 images/og-image-v2.jpg
+	convert /tmp/og-image.png -crop 1200x630+0+0 +repage -quality 92 images/og-image-v3.jpg
 	@rm -f /tmp/og-image.png
-	@identify images/og-image-v2.jpg
+	@identify images/og-image-v3.jpg
 
 
 # Live-preview the website with auto-reload.
@@ -63,6 +63,13 @@ strava:
 openalex:
 	python scripts/update_openalex.py
 	quarto render
+
+# Recompute InstaNovo's benchmark standing and current-model facts, rewrite the
+# generated phrases in the CV YAML and index.qmd, and re-render the CV. CI does
+# this weekly; see update-instanovo-facts.yml.
+instanovo-facts:
+	python scripts/update_instanovo_facts.py
+	rendercv render Jeroen_Van_Goey_CV.yaml --dont-generate-html --dont-generate-markdown --dont-generate-png
 
 # Remove the built site.
 clean:

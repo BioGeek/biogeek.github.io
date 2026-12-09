@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Jeroen Van Goey
-  headline: Staff Research Engineer building machine learning for biology, from research to production
+  headline: Staff Research Engineer & Team Lead, Machine Learning for Biology
   location: Cape Town, South Africa
   email: jeroen.vangoey@gmail.com
   phone: "+27724582796"
@@ -21,25 +21,25 @@ cv:
       - Published in *Nature Machine Intelligence* and *Nature Communications*, among other peer-reviewed venues.
       - "Currently looking for Staff/Principal Research Engineer roles in AI for science. Based in Cape Town, open to remote-first roles now and hybrid/on-site roles in Europe or the USA from 2027."
     Experience:
-      - company: InstaDeep
+      - company: InstaDeep (acquired by BioNTech)
         position: Staff Research Engineer, Machine Learning · BioAI Team Lead
         start_date: 2022-08
         end_date: present
         location: Cape Town, South Africa
         highlights:
-          - "**Tech lead and hiring manager** for two cross-disciplinary **ML research teams** of about 5 to 8 people: *de novo* peptide sequencing (with the Technical University of Denmark) and signal-peptide selection for secretion efficiency (with BioNTech)."
+          - "**Tech lead and hiring manager** for two cross-disciplinary ML research teams of about 5 to 8 people: *de novo* peptide sequencing (with the Technical University of Denmark) and signal-peptide selection for secretion efficiency (with BioNTech)."
           - Delivered a **client collaboration with Syngenta**, applying **genomic language models** (AgroNT, a Nucleotide Transformer trained on ~10.5 million genomic sequences spanning trillions of base pairs across 48 plant species) to accelerate crop trait research.
-          - Set **research direction** and take models **from research to production** (InstaNovo is available to commercial customers on [DeepChain](https://deepchain.bio/sequence-peptideswithout-reference-databases/)), balancing scientific rigour with reliable engineering.
+          - Set research direction and take models **from research to production** (InstaNovo is available to commercial customers on [DeepChain](https://deepchain.bio/sequence-peptideswithout-reference-databases/)), balancing scientific rigour with reliable engineering.
           - "**Lead the BioAI team** of InstaDeep's Cape Town office and serve as the office's **site manager** (an office of about 25 people); hire and grow the BioAI teams across the Cape Town and Kigali offices."
-          - "Directed the team's **ML engineering foundations**: scalable, Transformer-based libraries (Python / PyTorch) for large-scale training on InstaDeep's Kyber (~500 PFLOPs) and EuroHPC's MareNostrum 5 (260 PFLOPs) supercomputers, and the cloud (AWS, GCP)."
+          - "Directed the team's ML engineering foundations: **scalable, Transformer-based libraries** (Python / PyTorch) for large-scale training on InstaDeep's Kyber (~500 PFLOPs) and EuroHPC's MareNostrum 5 (260 PFLOPs) supercomputers, and the cloud (AWS, GCP)."
       - company: Barco
         position: Senior Software Development Engineer, Machine Learning
         start_date: 2020-02
         end_date: 2022-08
         location: Kortrijk, Belgium
         highlights:
-          - Built a TensorFlow Extended production pipeline (orchestrated with Apache Airflow) training deep-learning models on multispectral images to detect and classify melanoma skin cancers for Demetra, Barco's dermatology imaging device.
-          - Engineered the pipeline with **end-to-end data and model lineage tracking** to deliver the traceability and reproducibility that **regulated medical industries (FDA approval)** require.
+          - Built a **TensorFlow Extended production pipeline** (orchestrated with Apache Airflow) training deep-learning models on multispectral images to detect and classify melanoma skin cancers for Demetra, Barco's dermatology imaging device.
+          - Engineered the pipeline with **end-to-end data and model lineage tracking** to deliver the traceability and reproducibility that **FDA 510(k) clearance** requires.
           - Worked across the research, cloud-backend and mobile/web frontend teams.
       - company: Bayer Crop Science, then BASF
         position: Bioinformatics Researcher, Manager of the Python & R Platforms
@@ -47,7 +47,7 @@ cv:
         end_date: 2020-01
         location: Zwijnaarde, Belgium
         highlights:
-          - "Owned the **Python/R data-analysis platform** used by **480 researchers and data scientists**: technical support, proactive monitoring and root-cause analysis, **training** (NumPy, pandas, BioPython) and **mentoring** across the company's internal research community."
+          - "Owned the **Python/R data-analysis platform** used by **480 researchers and data scientists**: technical support, proactive monitoring and root-cause analysis, training (NumPy, pandas, BioPython) and mentoring across the company's internal research community."
           - The Zwijnaarde site was divested from Bayer Crop Science to BASF as part of Bayer's acquisition of Monsanto; I continued in the same role across the transition.
       - company: Applied Maths (acquired by bioMérieux)
         position: Bioinformatics Software Developer
@@ -62,7 +62,7 @@ cv:
         journal: Nature Machine Intelligence
         doi: 10.1038/s42256-025-01019-5
         date: 2025
-        summary: Trained on ~63 million spectra; top-ranked in an independent benchmark of 17 de novo tools across 83 datasets; Altmetric attention score 100+ and 120+ GitHub stars.
+        summary: InstaNovo v1.2.0 (the current model) is trained on ~63 million spectra; InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank across 86 datasets in the living denovo_benchmarks (Nov 2026); Altmetric attention score 100+ and 120+ GitHub stars.
       - title: "InstaNovo-P: a *de novo* peptide sequencing model for phosphoproteomics"
         authors: ["J. Lauridsen", "V. Canbay", "…", "**J. Van Goey**", "…", "K. Kalogeropoulos"]
         journal: Nature Communications
@@ -103,18 +103,13 @@ cv:
         area: Erasmus interuniversity exchange
         date: 2002
         location: Barcelona, Spain
-      - institution: Møglestu videregående skole
-        area: AFS intercultural exchange program
-        start_date: 1996
-        end_date: 1997
-        location: Lillesand, Norway
     Skills:
       - label: Machine learning
         details: Transformers, diffusion models, large language models (LLMs), supervised & self-supervised learning
       - label: Frameworks
         details: PyTorch, TensorFlow / TFX, NumPy, pandas
       - label: MLOps
-        details: Kubernetes-based ML platforms ([AIchor](https://aichor.ai/)), Docker, CI/CD, workflow orchestration (Airflow, Dagster), experiment tracking (MLflow, Neptune, TensorBoard)
+        details: Kubernetes-based ML platform ([AIchor](https://aichor.ai/)), Docker, CI/CD, workflow orchestration (Airflow, Dagster), experiment tracking (MLflow, Neptune, TensorBoard)
       - label: Cloud
         details: Buckets, VMs, Cloud Run (AWS, GCP)
       - label: Scale
@@ -139,7 +134,7 @@ cv:
       - name: DTU PhD research stay
         date: 2026
         location: InstaDeep, Cape Town, South Africa
-        summary: Mentored a Technical University of Denmark (DTU) PhD student during a 3-month research stay at InstaDeep Cape Town, developing a foundational model for proteomics with rigorous software-engineering practices, part of the ongoing DTU and InstaDeep collaboration.
+        summary: Mentored a Technical University of Denmark (DTU) PhD student during a 3-month research stay at InstaDeep Cape Town, part of the ongoing DTU and InstaDeep collaboration. Together we developed InstaNovo-FM, a self-supervised foundation model for proteomics (bioRxiv preprint, 2026), with rigorous software-engineering practices.
       - name: Machine Learning for Biology practical
         date: 2023
         location: Deep Learning Indaba, Ghana
@@ -167,6 +162,7 @@ design:
     # the area text), so collapse the degree gutter for a clean two-column layout.
     degree_width: 0cm
   page:
+    size: a4
     top_margin: 0.5in
     bottom_margin: 0.5in
     left_margin: 0.55in

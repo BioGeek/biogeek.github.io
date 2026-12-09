@@ -1,0 +1,163 @@
+{
+  "tool": "InstaNovo",
+  "benchmark": {
+    "version": "1.2.2",
+    "position": 1,
+    "median_rank": 2.0,
+    "datasets_ranked_first": 39,
+    "n_tools_ranked": 16,
+    "n_tools_total": 19,
+    "n_datasets": 86,
+    "level": "peptide",
+    "as_of": "Nov 2026",
+    "upstream": {
+      "repo": "bittremieuxlab/denovo_benchmarks",
+      "commit": "53422da2897d951ba23d9fc9b85257cda519b9d7",
+      "commit_date": "2026-11-17T13:30:44Z",
+      "fetched": "2026-11-23"
+    },
+    "ranking_url": "https://jeroen.vangoey.be/awesome_de_novo_peptide_sequencing/#rank-across-every-dataset",
+    "ranking": [
+      {
+        "tool": "InstaNovo",
+        "version": "1.2.2",
+        "position": 1,
+        "median_rank": 2.0,
+        "median_ap_peptide": 0.8534,
+        "datasets_ranked_first": 39
+      },
+      {
+        "tool": "Novor",
+        "version": "v5.1.5-b302",
+        "position": 2,
+        "median_rank": 4.0,
+        "median_ap_peptide": 0.8254,
+        "datasets_ranked_first": 22
+      },
+      {
+        "tool": "RNovA",
+        "version": "1.0.0",
+        "position": 3,
+        "median_rank": 4.0,
+        "median_ap_peptide": 0.8248,
+        "datasets_ranked_first": 21
+      },
+      {
+        "tool": "π-HelixNovo",
+        "version": "bm-1.1.0",
+        "position": 4,
+        "median_rank": 5.0,
+        "median_ap_peptide": 0.8251,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "Pairwise",
+        "version": "bm-1.0.0",
+        "position": 5,
+        "median_rank": 5.0,
+        "median_ap_peptide": 0.8081,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "ContraNovo",
+        "version": "bm-1.0.0",
+        "position": 6,
+        "median_rank": 5.0,
+        "median_ap_peptide": 0.8081,
+        "datasets_ranked_first": 2
+      },
+      {
+        "tool": "π-PrimeNovo",
+        "version": "bm-1.0.0",
+        "position": 7,
+        "median_rank": 6.0,
+        "median_ap_peptide": 0.8017,
+        "datasets_ranked_first": 1
+      },
+      {
+        "tool": "Casanovo",
+        "version": "5.0.0",
+        "position": 8,
+        "median_rank": 8.0,
+        "median_ap_peptide": 0.7765,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "MDLMDec",
+        "version": "bm-1.0.0",
+        "position": 9,
+        "median_rank": 8.0,
+        "median_ap_peptide": 0.7522,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "Spectralis",
+        "version": "bm-1.0.0",
+        "position": 10,
+        "median_rank": 9.0,
+        "median_ap_peptide": 0.7288,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "SMSNet",
+        "version": "bm-1.0.0",
+        "position": 11,
+        "median_rank": 12.0,
+        "median_ap_peptide": 0.6018,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "AdaNovo",
+        "version": "bm-1.0.0",
+        "position": 12,
+        "median_rank": 12.0,
+        "median_ap_peptide": 0.5353,
+        "datasets_ranked_first": 1
+      },
+      {
+        "tool": "Denovo-GCN",
+        "version": "bm-1.0.0",
+        "position": 13,
+        "median_rank": 13.0,
+        "median_ap_peptide": 0.5593,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "BiATNovo",
+        "version": "bm-1.0.0",
+        "position": 14,
+        "median_rank": 13.0,
+        "median_ap_peptide": 0.4692,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "DePS",
+        "version": "bm-1.0.0",
+        "position": 15,
+        "median_rank": 14.0,
+        "median_ap_peptide": 0.4584,
+        "datasets_ranked_first": 0
+      },
+      {
+        "tool": "DeepNovo",
+        "version": "bm-1.0.0",
+        "position": 16,
+        "median_rank": 16.0,
+        "median_ap_peptide": 0.1996,
+        "datasets_ranked_first": 0
+      }
+    ],
+    "phrase": "InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank across 86 datasets in the living denovo_benchmarks (Nov 2026)"
+  },
+  "training": {
+    "version": "1.2.0",
+    "registry": "https://raw.githubusercontent.com/instadeepai/InstaNovo/main/instanovo/models.json",
+    "spectra": 63000000,
+    "source": "maintainer, 2026-12-09: ~63 million, 'probably the v1.2.0 version'; not yet in any public InstaNovo source",
+    "phrase": "InstaNovo v1.2.0 (the current model) is trained on ~63 million spectra"
+  },
+  "patterns": {
+    "benchmark": "InstaNovo v[0-9][0-9.]* ranks [a-z]+ of \\d+ tools by median peptide-level rank across \\d+ datasets in the living denovo(?:\\\\_|_)benchmarks \\([A-Z][a-z]{2} \\d{4}\\)",
+    "training": "InstaNovo v[0-9][0-9.]* \\(the current model\\) is trained on ~\\d+ million spectra"
+  }
+}
