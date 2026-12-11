@@ -28,7 +28,7 @@ format: html
     <a class="cta" href="https://scholar.google.com/citations?user=QinE3gcAAAAJ&hl=en"><i class="bi bi-mortarboard"></i> Google Scholar</a>
   </div>
   <ul class="proof">
-    <li>Published InstaNovo (a transformer model) and InstaNovo+ (a diffusion model) for <i>de novo</i> peptide sequencing in <strong>Nature Machine Intelligence</strong>, and InstaNovo-P (a model finetuned on phosphoproteomics data) in <strong>Nature Communications</strong>.</li>
+    <li>Published InstaNovo (a transformer model) and InstaNovo+ (a diffusion model) for <i>de novo</i> peptide sequencing in <strong>Nature Machine Intelligence</strong>, and InstaNovo-P (a model finetuned on phosphoproteomics data) and Winnow (rescoring and false-discovery-rate estimation) in <strong>Nature Communications</strong>.</li>
     <li>Lead BioAI teams working on peptide sequencing and signal-peptide selection.</li>
     <li>Built and shipped production-grade ML systems across GPUs, HPC, cloud, and scientific data pipelines.</li>
   </ul>
@@ -240,20 +240,20 @@ Published in *Nature Machine Intelligence* and *Nature Communications*, among ot
 </div>
 
 <div class="pub-card" id="pub-winnow">
-  <a class="pub-thumb" href="https://arxiv.org/abs/2509.24952">
+  <a class="pub-thumb" href="https://doi.org/10.1038/s41467-026-80056-z">
     <img width="480" height="418" loading="lazy" src="images/publications/winnow_figure1.png" alt="Winnow figure 1" />
   </a>
   <div class="pub-body">
-    <div class="pub-title"><a href="https://arxiv.org/abs/2509.24952"><i>De novo</i> peptide sequencing rescoring and FDR estimation with Winnow</a></div>
-    <div class="pub-authors">A. Mabona*, J. Daniel*, <span class="author-ellipsis" role="button" tabindex="0" aria-expanded="false" aria-label="Full author list: A. Mabona*, J. Daniel*, H. S. J. Knudsen, R. Catzel, K. M. Eloff, E. M. Schoof, N. Lopez Carranza, T. P. Jenkins, J. Van Goey†, K. Kalogeropoulos†" data-authors="A. Mabona*, J. Daniel*, H. S. J. Knudsen, R. Catzel, K. M. Eloff, E. M. Schoof, N. Lopez Carranza, T. P. Jenkins, J. Van Goey†, K. Kalogeropoulos†">...</span> <strong>J. Van Goey</strong><span class="author-role" aria-label="co-senior author" title="co-senior author">†</span>, K. Kalogeropoulos<span class="author-role" aria-label="co-senior author" title="co-senior author">†</span></div>
-    <div class="pub-venue"><span class="venue-name">arXiv</span> (preprint) · 2025</div>
+    <div class="pub-title"><a href="https://doi.org/10.1038/s41467-026-80056-z"><i>De novo</i> peptide sequencing rescoring and false discovery rate estimation with Winnow</a></div>
+    <div class="pub-authors">J. Daniel*, A. Mabona*, <span class="author-ellipsis" role="button" tabindex="0" aria-expanded="false" aria-label="Full author list: J. Daniel*, A. Mabona*, H. S. J. Knudsen, R. Catzel, K. M. Eloff, E. M. Schoof, N. Lopez Carranza, T. P. Jenkins, J. Van Goey†, K. Kalogeropoulos†" data-authors="J. Daniel*, A. Mabona*, H. S. J. Knudsen, R. Catzel, K. M. Eloff, E. M. Schoof, N. Lopez Carranza, T. P. Jenkins, J. Van Goey†, K. Kalogeropoulos†">...</span> <strong>J. Van Goey</strong><span class="author-role" aria-label="co-senior author" title="co-senior author">†</span>, K. Kalogeropoulos<span class="author-role" aria-label="co-senior author" title="co-senior author">†</span></div>
+    <div class="pub-venue"><span class="venue-name">Nature Communications</span> · 2026</div>
     <div class="pub-summary">A rescoring and false-discovery-rate framework that turns raw <i>de novo</i> predictions into calibrated, trustworthy peptide identifications.</div>
     <div class="pub-badges">
-      <a class="badge-primary" href="https://arxiv.org/abs/2509.24952"><i class="bi bi-file-earmark-text"></i> arXiv</a>
+      <a class="badge-primary" href="https://doi.org/10.1038/s41467-026-80056-z"><i class="bi bi-journal-text"></i> Nature Commun.</a>
       <a href="https://github.com/instadeepai/winnow"><i class="bi bi-github"></i> Code</a>
       <a href="https://instadeepai.github.io/winnow/"><i class="bi bi-book"></i> Docs</a>
       <a href="https://huggingface.co/datasets/InstaDeepAI/winnow-ms-datasets"><i class="bi bi-database"></i> Datasets</a>
-      <a href="files/bib/mabona2025novo.bib" download><i class="bi bi-quote"></i> BibTeX</a>
+      <a href="files/bib/daniel2026winnow.bib" download><i class="bi bi-quote"></i> BibTeX</a>
     </div>
   </div>
 </div>

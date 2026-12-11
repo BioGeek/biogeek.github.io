@@ -73,11 +73,11 @@ cv:
         journal: bioRxiv (preprint)
         doi: 10.64898/2026.09.03.747733
         date: 2026
-      - title: "*De novo* peptide sequencing rescoring and FDR estimation with Winnow"
-        authors: ["A. Mabona", "J. Daniel", "…", "**J. Van Goey**", "K. Kalogeropoulos"]
-        journal: arXiv (preprint)
-        doi: 10.48550/arXiv.2509.24952
-        date: 2025
+      - title: "*De novo* peptide sequencing rescoring and false discovery rate estimation with Winnow"
+        authors: ["J. Daniel", "A. Mabona", "…", "**J. Van Goey**", "K. Kalogeropoulos"]
+        journal: Nature Communications
+        doi: 10.1038/s41467-026-80056-z
+        date: 2026
       - title: A living proteomics benchmark for comprehensive evaluation of deep learning-based *de novo* peptide sequencing tools
         authors: ["M. Pominova", "**J. Van Goey**", "C. Adams", "…", "W. Bittremieux"]
         journal: Registered report (preprint)
