@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T14:12:39+00:00",
+  "generated_at": "2026-12-13T19:44:31+00:00",
   "user": "biogeek",
   "stats": {
-    "observations": 1711,
-    "species": 1085,
+    "observations": 1722,
+    "species": 1090,
     "threatened_observations": 93,
-    "research_grade": 831,
+    "research_grade": 836,
     "by_group": {
-      "Plantae": 778,
-      "Insecta": 312,
-      "Aves": 190,
-      "Mammalia": 135,
-      "Reptilia": 59,
+      "Plantae": 780,
+      "Insecta": 318,
+      "Aves": 191,
+      "Mammalia": 136,
+      "Reptilia": 60,
       "Fungi": 55,
       "Animalia": 52,
       "Arachnida": 45,
@@ -29,7 +29,7 @@
       "2023": 115,
       "2024": 495,
       "2025": 460,
-      "2026": 573
+      "2026": 584
     },
     "top_species": [
       {
@@ -43,14 +43,14 @@
         "count": 8
       },
       {
-        "species": "Schizonycha",
-        "common_name": "Longleg Chafers",
+        "species": "Agama atra",
+        "common_name": "Southern Rock Agama",
         "count": 8
       },
       {
-        "species": "Agama atra",
-        "common_name": "Southern Rock Agama",
-        "count": 7
+        "species": "Schizonycha",
+        "common_name": "Longleg Chafers",
+        "count": 8
       },
       {
         "species": "Antidorcas marsupialis",
@@ -68,6 +68,11 @@
         "count": 7
       },
       {
+        "species": "Milvus migrans",
+        "common_name": "Black Kite",
+        "count": 6
+      },
+      {
         "species": "Motacilla capensis",
         "common_name": "Cape Wagtail",
         "count": 6
@@ -75,11 +80,6 @@
       {
         "species": "Chersina angulata",
         "common_name": "Angulate Tortoise",
-        "count": 6
-      },
-      {
-        "species": "Arctocephalus pusillus",
-        "common_name": "Brown Fur Seal",
         "count": 6
       }
     ]
@@ -198,20 +198,6 @@
       "iucn": null
     },
     {
-      "id": 332198940,
-      "species": "Panthera leo melanochaita",
-      "common_name": "Southern Lion",
-      "group": "Mammalia",
-      "observed_on": "2025-12-20",
-      "place": "Siyanda, ZA-NC, ZA",
-      "quality_grade": "research",
-      "faves": 1,
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/602820219/large.jpg",
-      "uri": "https://www.inaturalist.org/observations/332198940",
-      "conservation_status": null,
-      "iucn": null
-    },
-    {
       "id": 324823211,
       "species": "Messor capensis",
       "common_name": "Cape Harvester Ant",
@@ -222,6 +208,20 @@
       "faves": 1,
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588006083/large.jpg",
       "uri": "https://www.inaturalist.org/observations/324823211",
+      "conservation_status": null,
+      "iucn": null
+    },
+    {
+      "id": 332198940,
+      "species": "Panthera leo melanochaita",
+      "common_name": "Southern Lion",
+      "group": "Mammalia",
+      "observed_on": "2025-12-20",
+      "place": "Siyanda, ZA-NC, ZA",
+      "quality_grade": "research",
+      "faves": 1,
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/602820219/large.jpg",
+      "uri": "https://www.inaturalist.org/observations/332198940",
       "conservation_status": null,
       "iucn": null
     },
@@ -3654,7 +3654,7 @@
       "lat": 14.71539,
       "lng": -17.49059,
       "group": "Mollusca",
-      "common_name": null,
+      "common_name": "Cuttlefishes",
       "species": "Sepiida"
     },
     {
@@ -7938,8 +7938,8 @@
       "lat": -19.18052,
       "lng": 15.91619,
       "group": "Insecta",
-      "common_name": "Rain Beetle",
-      "species": "Pterostichus melanarius"
+      "common_name": "Ground Beetles",
+      "species": "Carabidae"
     },
     {
       "lat": -19.18052,
@@ -12093,6 +12093,13 @@
       "species": "Dictyla"
     },
     {
+      "lat": -34.04359,
+      "lng": 18.3619,
+      "group": "Plantae",
+      "common_name": "Elephant bush",
+      "species": "Portulacaria afra"
+    },
+    {
       "lat": -34.04356,
       "lng": 18.36189,
       "group": "Insecta",
@@ -12105,6 +12112,76 @@
       "group": "Insecta",
       "common_name": "Detritus Moth",
       "species": "Opogona omoscopa"
+    },
+    {
+      "lat": -34.07006,
+      "lng": 19.61231,
+      "group": "Mammalia",
+      "common_name": "Domestic Horse",
+      "species": "Equus caballus"
+    },
+    {
+      "lat": -34.03103,
+      "lng": 19.66165,
+      "group": "Plantae",
+      "common_name": "Rough Plampers",
+      "species": "Corymbium africanum"
+    },
+    {
+      "lat": -34.02544,
+      "lng": 19.68008,
+      "group": "Reptilia",
+      "common_name": "Southern Rock Agama",
+      "species": "Agama atra"
+    },
+    {
+      "lat": -34.10291,
+      "lng": 19.68125,
+      "group": "Insecta",
+      "common_name": "Cabbage Stem Weevil",
+      "species": "Ceutorhynchus pallidactylus"
+    },
+    {
+      "lat": -34.10897,
+      "lng": 19.68263,
+      "group": "Aves",
+      "common_name": "Black Kite",
+      "species": "Milvus migrans"
+    },
+    {
+      "lat": -34.04359,
+      "lng": 18.36193,
+      "group": "Insecta",
+      "common_name": "Turnip Moth",
+      "species": "Agrotis segetum"
+    },
+    {
+      "lat": -34.04357,
+      "lng": 18.36194,
+      "group": "Insecta",
+      "common_name": "Cape Zebra Cockroach",
+      "species": "Temnopteryx phalerata"
+    },
+    {
+      "lat": -34.04011,
+      "lng": 18.36119,
+      "group": "Insecta",
+      "common_name": "Vedalia Beetle",
+      "species": "Novius cardinalis"
+    },
+    {
+      "lat": -34.04358,
+      "lng": 18.36186,
+      "group": "Insecta",
+      "common_name": "Echo Moth",
+      "species": "Achaea echo"
+    },
+    {
+      "lat": -34.04359,
+      "lng": 18.36191,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Boerias"
     },
     {
       "lat": -34.04062,
