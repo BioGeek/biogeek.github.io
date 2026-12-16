@@ -62,7 +62,7 @@ cv:
         journal: Nature Machine Intelligence
         doi: 10.1038/s42256-025-01019-5
         date: 2025
-        summary: InstaNovo v1.2.0 (the current model) is trained on ~63 million spectra; InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank across 86 datasets in the living denovo_benchmarks (Nov 2026); Altmetric attention score 100+ and 120+ GitHub stars.
+        summary: InstaNovo v1.3.0 (the current model) is trained on ~102 million spectra; InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank across 86 datasets in the living denovo_benchmarks (Nov 2026); Altmetric attention score 100+ and 120+ GitHub stars.
       - title: "InstaNovo-P: a *de novo* peptide sequencing model for phosphoproteomics"
         authors: ["J. Lauridsen", "V. Canbay", "…", "**J. Van Goey**", "…", "K. Kalogeropoulos"]
         journal: Nature Communications

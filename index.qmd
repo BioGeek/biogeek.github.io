@@ -66,7 +66,7 @@ I build and ship machine-learning systems for science. My main application is *d
 
 <ul class="proof">
   <li><strong>Benchmarked in the open:</strong> InstaNovo v1.2.2 ranks first of 16 tools by median peptide-level rank across 86 datasets in the living denovo_benchmarks (Nov 2026). <a href="https://jeroen.vangoey.be/awesome_de_novo_peptide_sequencing/#rank-across-every-dataset">See the ranking</a>.</li>
-  <li><strong>Built for scale:</strong> distributed training on large public datasets curated with automated LLM labelling; InstaNovo v1.2.0 (the current model) is trained on ~63 million spectra.</li>
+  <li><strong>Built for scale:</strong> distributed training on large public datasets curated with automated LLM labelling; InstaNovo v1.3.0 (the current model) is trained on ~102 million spectra.</li>
 </ul>
 ```
 

@@ -2,5 +2,9 @@
   "1.2.0": {
     "spectra": 63000000,
     "source": "maintainer, 2026-12-09: ~63 million, 'probably the v1.2.0 version'; not yet in any public InstaNovo source"
+  },
+  "1.3.0": {
+    "spectra": 101500000,
+    "source": "InstaNovo v1.3.0 release notes: '101.5M cleaned spectra of 4.35M peptides' (https://github.com/instadeepai/InstaNovo/releases/tag/1.3.0)"
   }
 }
