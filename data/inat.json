@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T19:44:31+00:00",
+  "generated_at": "2026-12-20T10:36:49+00:00",
   "user": "biogeek",
   "stats": {
-    "observations": 1722,
-    "species": 1090,
+    "observations": 1728,
+    "species": 1093,
     "threatened_observations": 93,
-    "research_grade": 836,
+    "research_grade": 839,
     "by_group": {
-      "Plantae": 780,
-      "Insecta": 318,
+      "Plantae": 783,
+      "Insecta": 321,
       "Aves": 191,
       "Mammalia": 136,
       "Reptilia": 60,
@@ -29,7 +29,7 @@
       "2023": 115,
       "2024": 495,
       "2025": 460,
-      "2026": 584
+      "2026": 590
     },
     "top_species": [
       {
@@ -11123,8 +11123,8 @@
       "lat": -32.9487,
       "lng": 19.41628,
       "group": "Plantae",
-      "common_name": "monocots",
-      "species": "Liliopsida"
+      "common_name": "iris family",
+      "species": "Iridaceae"
     },
     {
       "lat": -32.94846,
@@ -11473,8 +11473,8 @@
       "lat": -32.95535,
       "lng": 19.42506,
       "group": "Arachnida",
-      "common_name": "Namaqua Burrowing Scorpion",
-      "species": "Opistophthalmus pallipes"
+      "common_name": null,
+      "species": "Scorpionoidea"
     },
     {
       "lat": -32.95605,
@@ -12182,6 +12182,48 @@
       "group": "Insecta",
       "common_name": null,
       "species": "Boerias"
+    },
+    {
+      "lat": -34.04359,
+      "lng": 18.36189,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Proctarrelabis"
+    },
+    {
+      "lat": -34.04363,
+      "lng": 18.36182,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Proctarrelabis"
+    },
+    {
+      "lat": -34.00875,
+      "lng": 20.42297,
+      "group": "Plantae",
+      "common_name": "Vigorous Bramble",
+      "species": "Rubus affinis"
+    },
+    {
+      "lat": -34.00843,
+      "lng": 20.42543,
+      "group": "Plantae",
+      "common_name": "Bluecrown passionflower",
+      "species": "Passiflora caerulea"
+    },
+    {
+      "lat": -34.00793,
+      "lng": 20.42158,
+      "group": "Plantae",
+      "common_name": "Field Dodder",
+      "species": "Cuscuta campestris"
+    },
+    {
+      "lat": -34.00793,
+      "lng": 20.42158,
+      "group": "Insecta",
+      "common_name": "Warrior Acraea",
+      "species": "Tildia acara"
     },
     {
       "lat": -34.04062,
