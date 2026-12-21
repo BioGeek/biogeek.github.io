@@ -12611,6 +12611,28 @@
     ],
     "total_elevation_gain": 12.0
   },
+  "21411108846": {
+    "_weather": {
+      "cat": "cloudy",
+      "precip": 0.0,
+      "temp": 32.0
+    },
+    "distance": 15904.3,
+    "id": 21411108846,
+    "map": {
+      "summary_polyline": "vfqnEiht{BLc@@QAkBfC}Aj@q@l@Qb@q@nBiALkD}@gFkAuBTLqBoAiEqHyCa@tDbFpBnDw@u@eAPQfAa@CBYSdAQRS}@OvAi@ZkCsB_@g@}AsCwAiDs@q@KBM[aA]mIaAqCiAu@IcAAcB_Eg@Ym@F[KcAxAi@wCwGkKyBeAsB[e@[e@@}H_BaEaBoDaBwAUi@_@o@wAqBm@u@C_AkBGDX`A@dARh@MtAcA`B}BdCo@fBSA?EFJRg@w@QBo@e@Nf@kA_@ALa@UANM?a@So@Jk@Q]FaBRk@g@}AYcB^aBEuAGIHQIwAF_@Uc@_@iBi@uEeAWOs@kAAScAFgBo@i@@YU@PC?Yd@k@BsAMMGkA\\{CBm@?mBJ_@E{@So@N_AGGLoBGUHEAa@Ne@Ga@NKKD?SKIb@Ed@_Bd@s@r@wEEuCL_BOq@NgBCuAr@oD}@iERyCFw@TkAx@cBTmC`AgC?c@eAy@?S_@IKQDMRPQMAId@_@~BY^q@HNX?vCWt@}@dGoCvDoArAO~@e@VAf@r@N?t@i@p@GNe@MDTOZuAH?GJt@}@nA_@MFY~BFrA\\[B\\MZj@UBPMZ`@I`@j@BdBNlCt@fCHv@j@lAr@fAz@P^Z_@Vi@nALR`AVJ^nBB[l@?h@KVKjAi@hB?\\QNQzBRp@`@HJ`@rC`CEb@P`@Al@?QILJe@A_@SaA{@[gBoBv@Ej@HbAKjAoAdAEpAhAfA|AjAbCh@`Bv@pE|@rApAFlCsA|@ArEjAf@TxBLl@Kp@P\\b@A`@HBIB@bAy@hEcBhB_ApCe@j@o@BqAa@oDqCUc@mAOc@F_Al@oB`@sAj@WbAq@nAi@f@o@RQVYfB{@tBuAtJeBlD{@z@u@@aBe@_EEeBq@[HSv@Tr@|BjClB`Ea@y@`@Cv@d@zGCtDr@WRv@HDHQTf@Bl@d@fB\\lC^x@VBFABnBVrBp@?NT?zCdBPRK^FHn@NzAdApACJN@t@h@h@`A?l@XdAe@b@?`JnANG~Dh@dEv@~@~BpAvBjDrHZZLj@vBxDjAhAr@\\?REIfFlDZH`@WZLb@tDDxAMrAu@jBqCfByCdAyFhDqGxEeDrBmB`BmDpB_@b@sChBGf@JbAMpA^rAz@nA"
+    },
+    "moving_time": 9935,
+    "name": "Hermitage Avenue-Wolfkloof Hut to Glenstroom Hut-Appelsbos Circle Trail",
+    "sport_type": "TrailRun",
+    "start_date": "2026-12-20T12:14:03Z",
+    "start_date_local": "2026-12-20T14:14:03Z",
+    "start_latlng": [
+      -34.008277,
+      20.425179
+    ],
+    "total_elevation_gain": 659.7
+  },
   "2144191203": {
     "_weather": {
       "cat": "clear",
