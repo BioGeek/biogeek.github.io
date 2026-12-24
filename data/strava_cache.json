@@ -12655,6 +12655,28 @@
     ],
     "total_elevation_gain": 23.0
   },
+  "21450806067": {
+    "_weather": {
+      "cat": "clear",
+      "precip": 0.0,
+      "temp": 16.3
+    },
+    "distance": 7164.5,
+    "id": 21450806067,
+    "map": {
+      "summary_polyline": "hdvoEai|eCEBB@@Lz@pCHDl@@zAEJBLLNnAPzBl@lDJRLDbBI^M@AAE@DF?xAEXFTJJJTpA?XCn@@RBA@\\I|@FvAT~@Zl@Zb@`@HL?@AACA@VJhA?b@ERBbAPCA\\NTBRKJQFw@Ii@JUJEAC@DRBT^R?JLDh@Qv@@F?IEBa@tAS^Oj@EBECEHi@IKKGBa@z@YDOLGLI^OZG@CNOVIAEBYh@OQEMEAIBAFQLGx@DXEX?ZKf@Ch@@f@EZIX?LBNNVHd@n@f@FXR^RJBABLL^NKJDFRFBFRXVRl@VHJRNp@If@JlAM`ABj@@BXANOHALBHJZ?VHLNF|@HFXENDB\\JRFDPBCFZn@VCFDFZJF?DDAPFNIPANOZDJKB@HRF?HMRoA?IGEULM?AMPg@AIGAYFOCYSWY[s@SqAI@DB?GBAHBDIEGK?COPwAN@JGHIBKCAH?FQFEON@CAHa@X[Ge@GIOD@?LJ?JNT?DFCP?b@Iv@FDFCDFCHAd@BVJX`@t@XVNFn@H?XMNAJHBLIPADHKN?VI\\MNI?QUOPUIIBMPa@BOIUc@GEUEWs@[OOi@]DICIY?_@KYUGo@EGKEAO@SJQEAKFY@c@Fk@K{@?[FSAQ]s@[MEEI]O[MIYa@{@m@Oa@e@o@[]Qu@C]P}@Ge@P}@BoACa@Jo@JEJ@DCDBDPN?Ze@AC?BJCHG@GTCNIJSC_@@STY^KP[H[HBDNLFr@KHYAIZo@F_@HKPi@NaAGUOSCAQBIIGO]ECB?H?KDAHDNIDKMNQFKLKADE@@EF[BGEMk@QS[AUHOAOECOBQTa@X{A^QLUC]J_AHIPCBKIi@AWNBRSAe@GS?KE[@[AOIOA_@Bm@AUBUHEFs@EUKM@_@J[NQ@MVKJ[PAJo@HSJI@QPQAa@NYHECKHGBWTWNBFYGe@KSBe@IQIAUOYCYWCDSEAJK?EQBIGQLa@ACKAGGNkAJe@JQFg@ILYHEAGOQC?SEYDW?UGSKGJ_@M_@_@C[g@@KJOHE?BLCJ[HgBn@kBEQKEK]OGAMICCGo@G[HGVBVKFGRDtAGLGl@KXINi@X{@JQLGLEVLhDIlC?~@Cd@IB[CUD_Ah@}@r@{@j@KNYL[`@gCxB}@nAGTOVG^@VI\\?RED?TM^UF{@DQGm@BOCEI?M_@kAG]IOBMPA@IB?"
+    },
+    "moving_time": 3135,
+    "name": "Saint Blaize trail at Pinnacle Point Golf Resort",
+    "sport_type": "Run",
+    "start_date": "2026-12-24T05:29:46Z",
+    "start_date_local": "2026-12-24T07:29:46Z",
+    "start_latlng": [
+      -34.197328,
+      22.104656
+    ],
+    "total_elevation_gain": 227.3
+  },
   "2152637766": {
     "_weather": {
       "cat": "clear",
