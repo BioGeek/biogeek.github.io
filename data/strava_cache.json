@@ -12677,6 +12677,28 @@
     ],
     "total_elevation_gain": 227.3
   },
+  "21461307645": {
+    "_weather": {
+      "cat": "clear",
+      "precip": 0.0,
+      "temp": 23.2
+    },
+    "distance": 12159.0,
+    "id": 21461307645,
+    "map": {
+      "summary_polyline": "tbhnEmxafCg@GEJBhAk@h@iAHmBMy@a@uA_AODKZD@?JKD{A\\g@OAKDDO?@ILFMBWMWDe@J_@l@OdABbAb@zAZh@RT`@RXADF`@?d@JZ?r@XpCdDX`@j@fAALNXXhALrACnAFTAt@\\bBCVEp@gAtAe@f@OH}@lAc@Jg@EGGwAUkAPg@NeDhCsAh@{@F_Bg@sDgBsDkAuBw@DBkCiAaFgBaFcC[KIDk@GoALoDP]HwCPa@Ak@H]Ao@JGEa@LUCAM[Pu@MeAo@y@SYYkBcAu@KoAc@o@YcB@}@OIB@DOI_@IkAKaAYCFDGAFMMcAQgAISKs@Qm@A_Ce@WPQ?Wd@c@f@c@TS@EGDJIKs@Bk@RGn@H|@OxAWv@Y^wB`AyAzAeBvAc@Ta@b@_@c@Ms@MQDIU_@DBO]DIUo@Ik@KOQmAgB}GBYO_ABKQk@YoDQm@UkBBc@DGa@QBHIKJCK@CG@WYKQ_@\\n@N??VDLBEAFXDDNNOl@QDMLBIEf@IXS^Cf@m@RGl@eA\\gANgA\\eALQ~@]PQnAi@NEFBEBC?LIf@C^^GAB`ADb@IxCo@rI_@bBIXMLCV^FVNvDfAJNHl@p@pAp@`@lAD~@kAM@|@{A^wCL_@ZiCdDiIEAL_@EYS]o@c@c@aCEoE@oAEWAwB@aEO}@cAqAWs@Iu@EaDSy@i@[sAU_BBYIYi@AWFMGCBBHGv@kANg@EWg@[DAMMgC}Aa@_@gB{@m@K_APWQD_@NUVMh@EfB_@dCOrDq@z@Sb@YLSD[IcAm@aC{@gAUg@QG?SCPs@iA}@q@Ug@BUJGT?tDlATCTR^QXBDK^@ROR?l@BPL`@Cz@LPEl@NfAAvDm@|AKdBDfBPBEXNh@?JF`@Er@DrBObBa@LSN?l@i@PCJM^IP?HJDVGR?LXbAf@~@`@`@dJ|CzCjAlAt@`@H\\j@JBLVPFBRPL`@v@fBzAFAtA`ApCfAvFfAVL`AH^HDTc@`DKlA?|BRhCj@`EDpBIZeAhCq@bDcB~CCTFNJBNGZ]@O\\UVCf@JjAlADZ\\N@Ll@d@LZ`CzAHLb@SrADjAm@tASXDALL`@?p@YRDB@KJE?POZ]BOHEL`@JCCH?XRFGl@E`@SRe@RI\\LnAdAl@Vn@E\\Lj@AXM\\CVS"
+    },
+    "moving_time": 7606,
+    "name": "Willie se waterval 🥵",
+    "sport_type": "TrailRun",
+    "start_date": "2026-12-25T07:15:39Z",
+    "start_date_local": "2026-12-25T09:15:39Z",
+    "start_latlng": [
+      -33.961545,
+      22.132713
+    ],
+    "total_elevation_gain": 407.0
+  },
   "2152637766": {
     "_weather": {
       "cat": "clear",
