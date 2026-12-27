@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-20T10:36:49+00:00",
+  "generated_at": "2026-12-27T11:37:32+00:00",
   "user": "biogeek",
   "stats": {
-    "observations": 1728,
-    "species": 1093,
-    "threatened_observations": 93,
-    "research_grade": 839,
+    "observations": 1792,
+    "species": 1129,
+    "threatened_observations": 95,
+    "research_grade": 859,
     "by_group": {
-      "Plantae": 783,
-      "Insecta": 321,
-      "Aves": 191,
-      "Mammalia": 136,
-      "Reptilia": 60,
-      "Fungi": 55,
-      "Animalia": 52,
+      "Plantae": 800,
+      "Insecta": 334,
+      "Aves": 194,
+      "Mammalia": 143,
+      "Reptilia": 62,
+      "Animalia": 60,
+      "Fungi": 58,
       "Arachnida": 45,
-      "Actinopterygii": 35,
-      "Mollusca": 31,
-      "Amphibia": 13,
+      "Mollusca": 39,
+      "Actinopterygii": 36,
+      "Amphibia": 14,
       "Unknown": 4,
-      "Protozoa": 1,
-      "Chromista": 1
+      "Chromista": 2,
+      "Protozoa": 1
     },
     "by_year": {
       "2008": 12,
@@ -29,7 +29,7 @@
       "2023": 115,
       "2024": 495,
       "2025": 460,
-      "2026": 590
+      "2026": 654
     },
     "top_species": [
       {
@@ -40,7 +40,7 @@
       {
         "species": "Struthio camelus",
         "common_name": "Common Ostrich",
-        "count": 8
+        "count": 9
       },
       {
         "species": "Agama atra",
@@ -53,8 +53,18 @@
         "count": 8
       },
       {
+        "species": "Chersina angulata",
+        "common_name": "Angulate Tortoise",
+        "count": 7
+      },
+      {
         "species": "Antidorcas marsupialis",
         "common_name": "Springbok",
+        "count": 7
+      },
+      {
+        "species": "Loxodonta africana",
+        "common_name": "African Savanna Elephant",
         "count": 7
       },
       {
@@ -70,16 +80,6 @@
       {
         "species": "Milvus migrans",
         "common_name": "Black Kite",
-        "count": 6
-      },
-      {
-        "species": "Motacilla capensis",
-        "common_name": "Cape Wagtail",
-        "count": 6
-      },
-      {
-        "species": "Chersina angulata",
-        "common_name": "Angulate Tortoise",
         "count": 6
       }
     ]
@@ -198,20 +198,6 @@
       "iucn": null
     },
     {
-      "id": 324823211,
-      "species": "Messor capensis",
-      "common_name": "Cape Harvester Ant",
-      "group": "Insecta",
-      "observed_on": "2025-11-04",
-      "place": "Mainstream, Scott Estate, Cape Town, 7806, South Africa",
-      "quality_grade": "needs_id",
-      "faves": 1,
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588006083/large.jpg",
-      "uri": "https://www.inaturalist.org/observations/324823211",
-      "conservation_status": null,
-      "iucn": null
-    },
-    {
       "id": 332198940,
       "species": "Panthera leo melanochaita",
       "common_name": "Southern Lion",
@@ -222,6 +208,20 @@
       "faves": 1,
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/602820219/large.jpg",
       "uri": "https://www.inaturalist.org/observations/332198940",
+      "conservation_status": null,
+      "iucn": null
+    },
+    {
+      "id": 324823211,
+      "species": "Messor capensis",
+      "common_name": "Cape Harvester Ant",
+      "group": "Insecta",
+      "observed_on": "2025-11-04",
+      "place": "Mainstream, Scott Estate, Cape Town, 7806, South Africa",
+      "quality_grade": "needs_id",
+      "faves": 1,
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588006083/large.jpg",
+      "uri": "https://www.inaturalist.org/observations/324823211",
       "conservation_status": null,
       "iucn": null
     },
@@ -8029,8 +8029,8 @@
       "lat": -18.79344,
       "lng": 18.92634,
       "group": "Insecta",
-      "common_name": "Helvolus-group Driver Ants and Allies",
-      "species": "Dorylus helvolus"
+      "common_name": null,
+      "species": "Dorylus fulvus"
     },
     {
       "lat": -18.79344,
@@ -8500,13 +8500,6 @@
       "group": "Reptilia",
       "common_name": "Chobe Dwarf Gecko",
       "species": "Lygodactylus chobiensis"
-    },
-    {
-      "lat": -20.20942,
-      "lng": 25.25784,
-      "group": "Animalia",
-      "common_name": "Slender and Two-Spined Millipedes",
-      "species": "Odontopygidae"
     },
     {
       "lat": -20.20942,
@@ -12198,6 +12191,13 @@
       "species": "Proctarrelabis"
     },
     {
+      "lat": -34.00903,
+      "lng": 20.42293,
+      "group": "Plantae",
+      "common_name": "Purple Ragwort",
+      "species": "Senecio purpureus"
+    },
+    {
       "lat": -34.00875,
       "lng": 20.42297,
       "group": "Plantae",
@@ -12224,6 +12224,454 @@
       "group": "Insecta",
       "common_name": "Warrior Acraea",
       "species": "Tildia acara"
+    },
+    {
+      "lat": -34.00848,
+      "lng": 20.42559,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Polistes africanus"
+    },
+    {
+      "lat": -33.99066,
+      "lng": 20.43691,
+      "group": "Plantae",
+      "common_name": "Red Inkflower",
+      "species": "Harveya stenosiphon"
+    },
+    {
+      "lat": -33.99038,
+      "lng": 20.43811,
+      "group": "Reptilia",
+      "common_name": "Graceful Crag Lizard",
+      "species": "Hemicordylus capensis"
+    },
+    {
+      "lat": -33.99017,
+      "lng": 20.44139,
+      "group": "Plantae",
+      "common_name": "Cape Inkflower",
+      "species": "Harveya capensis"
+    },
+    {
+      "lat": -33.98883,
+      "lng": 20.44898,
+      "group": "Plantae",
+      "common_name": "Common Scaly Sewejaartjie",
+      "species": "Edmondia sesamoides"
+    },
+    {
+      "lat": -33.98888,
+      "lng": 20.44926,
+      "group": "Plantae",
+      "common_name": "Kolkols",
+      "species": "Berzelia"
+    },
+    {
+      "lat": -33.9897,
+      "lng": 20.45403,
+      "group": "Plantae",
+      "common_name": "Coral Fern",
+      "species": "Gleichenia polypodioides"
+    },
+    {
+      "lat": -33.99053,
+      "lng": 20.45986,
+      "group": "Plantae",
+      "common_name": "See-through Heath",
+      "species": "Erica transparens"
+    },
+    {
+      "lat": -33.99067,
+      "lng": 20.46127,
+      "group": "Fungi",
+      "common_name": "Cinnabar Bracket",
+      "species": "Trametes sanguinea"
+    },
+    {
+      "lat": -33.99112,
+      "lng": 20.46153,
+      "group": "Plantae",
+      "common_name": "Forest Marguerite",
+      "species": "Osmitopsis osmitoides"
+    },
+    {
+      "lat": -34.01669,
+      "lng": 20.44909,
+      "group": "Mammalia",
+      "common_name": "Honey Badger",
+      "species": "Mellivora capensis"
+    },
+    {
+      "lat": -34.0083,
+      "lng": 20.42418,
+      "group": "Amphibia",
+      "common_name": "African Clawed Frog",
+      "species": "Xenopus laevis"
+    },
+    {
+      "lat": -34.18782,
+      "lng": 21.80923,
+      "group": "Reptilia",
+      "common_name": "Angulate Tortoise",
+      "species": "Chersina angulata"
+    },
+    {
+      "lat": -34.18331,
+      "lng": 22.15786,
+      "group": "Animalia",
+      "common_name": "Dwarf Cushion Star",
+      "species": "Parvulastra exigua"
+    },
+    {
+      "lat": -34.18327,
+      "lng": 22.15797,
+      "group": "Mollusca",
+      "common_name": "Spiny Chiton",
+      "species": "Acanthochitona garnoti"
+    },
+    {
+      "lat": -34.18327,
+      "lng": 22.15797,
+      "group": "Mollusca",
+      "common_name": "Spiny Chiton",
+      "species": "Acanthochitona garnoti"
+    },
+    {
+      "lat": -34.18327,
+      "lng": 22.15797,
+      "group": "Animalia",
+      "common_name": "False Plum Anemone",
+      "species": "Pseudactinia flagellifera"
+    },
+    {
+      "lat": -34.18327,
+      "lng": 22.15797,
+      "group": "Mollusca",
+      "common_name": "ribbed false-limpet",
+      "species": "Siphonaria concinna"
+    },
+    {
+      "lat": -34.18404,
+      "lng": 22.1572,
+      "group": "Fungi",
+      "common_name": "Tattered Jellyskin Lichen",
+      "species": "Scytinium lichenoides"
+    },
+    {
+      "lat": -34.18317,
+      "lng": 22.1578,
+      "group": "Plantae",
+      "common_name": null,
+      "species": "Prasiola"
+    },
+    {
+      "lat": -34.18389,
+      "lng": 22.15673,
+      "group": "Mollusca",
+      "common_name": "Cape False Limpet",
+      "species": "Siphonaria capensis"
+    },
+    {
+      "lat": -34.18285,
+      "lng": 22.15815,
+      "group": "Animalia",
+      "common_name": "Cape sea urchin",
+      "species": "Parechinus angulosus"
+    },
+    {
+      "lat": -34.18237,
+      "lng": 22.1582,
+      "group": "Actinopterygii",
+      "common_name": "Banded Goby",
+      "species": "Caffrogobius caffer"
+    },
+    {
+      "lat": -34.18212,
+      "lng": 22.15832,
+      "group": "Chromista",
+      "common_name": "Different-leaf Sargassum",
+      "species": "Sargassum incisifolium"
+    },
+    {
+      "lat": -34.18258,
+      "lng": 22.15729,
+      "group": "Animalia",
+      "common_name": "Spiny Starfish",
+      "species": "Marthasterias africana"
+    },
+    {
+      "lat": -34.18289,
+      "lng": 22.15707,
+      "group": "Fungi",
+      "common_name": "Cinnabar Bracket",
+      "species": "Trametes sanguinea"
+    },
+    {
+      "lat": -34.18226,
+      "lng": 22.1581,
+      "group": "Mollusca",
+      "common_name": "Cape False Limpet",
+      "species": "Siphonaria capensis"
+    },
+    {
+      "lat": -34.17903,
+      "lng": 21.80245,
+      "group": "Mammalia",
+      "common_name": "Greater Kudu",
+      "species": "Tragelaphus strepsiceros"
+    },
+    {
+      "lat": -34.17907,
+      "lng": 21.80245,
+      "group": "Mammalia",
+      "common_name": "Leopard",
+      "species": "Panthera pardus"
+    },
+    {
+      "lat": -34.17907,
+      "lng": 21.80245,
+      "group": "Mammalia",
+      "common_name": "Southern Giraffe",
+      "species": "Giraffa giraffa"
+    },
+    {
+      "lat": -34.16719,
+      "lng": 21.79872,
+      "group": "Aves",
+      "common_name": "Common Ostrich",
+      "species": "Struthio camelus"
+    },
+    {
+      "lat": -34.14411,
+      "lng": 21.88255,
+      "group": "Mammalia",
+      "common_name": "African Savanna Elephant",
+      "species": "Loxodonta africana"
+    },
+    {
+      "lat": -34.16948,
+      "lng": 21.80614,
+      "group": "Mammalia",
+      "common_name": "Impala",
+      "species": "Aepyceros melampus"
+    },
+    {
+      "lat": -34.20514,
+      "lng": 22.08955,
+      "group": "Mollusca",
+      "common_name": "pink-rayed limpet",
+      "species": "Cymbula miniata"
+    },
+    {
+      "lat": -34.20654,
+      "lng": 22.08987,
+      "group": "Mammalia",
+      "common_name": "Cape Rock Hyrax",
+      "species": "Procavia capensis capensis"
+    },
+    {
+      "lat": -34.20564,
+      "lng": 22.09012,
+      "group": "Aves",
+      "common_name": "Cape Spurfowl",
+      "species": "Pternistis capensis"
+    },
+    {
+      "lat": -34.20164,
+      "lng": 22.09726,
+      "group": "Aves",
+      "common_name": "Grey-backed Cisticola",
+      "species": "Cisticola subruficapilla"
+    },
+    {
+      "lat": -34.20176,
+      "lng": 22.09735,
+      "group": "Plantae",
+      "common_name": "ivy geranium",
+      "species": "Pelargonium peltatum"
+    },
+    {
+      "lat": -34.19746,
+      "lng": 22.10455,
+      "group": "Insecta",
+      "common_name": "Striped Toktokkie",
+      "species": "Mariazofia gibba"
+    },
+    {
+      "lat": -34.20406,
+      "lng": 22.09356,
+      "group": "Plantae",
+      "common_name": "Well-forked Coralline",
+      "species": "Jania verrucosa"
+    },
+    {
+      "lat": -34.203,
+      "lng": 22.09891,
+      "group": "Plantae",
+      "common_name": "Florideophycean algae",
+      "species": "Florideophyceae"
+    },
+    {
+      "lat": -34.20401,
+      "lng": 22.09368,
+      "group": "Animalia",
+      "common_name": "Dwarf Cushion Star",
+      "species": "Parvulastra exigua"
+    },
+    {
+      "lat": -34.20401,
+      "lng": 22.09368,
+      "group": "Animalia",
+      "common_name": "False Plum Anemone",
+      "species": "Pseudactinia flagellifera"
+    },
+    {
+      "lat": -34.20401,
+      "lng": 22.09368,
+      "group": "Mollusca",
+      "common_name": "Spiny Chiton",
+      "species": "Acanthochitona garnoti"
+    },
+    {
+      "lat": -34.20401,
+      "lng": 22.09368,
+      "group": "Mollusca",
+      "common_name": "Patellid Limpets",
+      "species": "Patellidae"
+    },
+    {
+      "lat": -34.20481,
+      "lng": 22.08955,
+      "group": "Animalia",
+      "common_name": "False Plum Anemone",
+      "species": "Pseudactinia flagellifera"
+    },
+    {
+      "lat": -34.20394,
+      "lng": 22.09365,
+      "group": "Plantae",
+      "common_name": "Common Coralline",
+      "species": "Corallina officinalis"
+    },
+    {
+      "lat": -34.20414,
+      "lng": 22.09335,
+      "group": "Animalia",
+      "common_name": "Southern Man-O-War",
+      "species": "Physalia megalista"
+    },
+    {
+      "lat": -33.94306,
+      "lng": 22.1283,
+      "group": "Plantae",
+      "common_name": "Wild Violet",
+      "species": "Monopsis unidentata"
+    },
+    {
+      "lat": -33.9421,
+      "lng": 22.12856,
+      "group": "Animalia",
+      "common_name": "Ringleg Black Millipede",
+      "species": "Doratogonus annulipes"
+    },
+    {
+      "lat": -33.93582,
+      "lng": 22.13109,
+      "group": "Plantae",
+      "common_name": "Outeniqua Puffbush",
+      "species": "Pseudoselago outeniquensis"
+    },
+    {
+      "lat": -33.93849,
+      "lng": 22.13365,
+      "group": "Plantae",
+      "common_name": "Garden Lobelia",
+      "species": "Lobelia erinus"
+    },
+    {
+      "lat": -33.93861,
+      "lng": 22.13369,
+      "group": "Insecta",
+      "common_name": "Cape Mountain Cockroach",
+      "species": "Aptera fusca"
+    },
+    {
+      "lat": -33.94538,
+      "lng": 22.1455,
+      "group": "Plantae",
+      "common_name": "Poison Starapple",
+      "species": "Diospyros dichrophylla"
+    },
+    {
+      "lat": -33.96122,
+      "lng": 22.13365,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Adoretus"
+    },
+    {
+      "lat": -33.96122,
+      "lng": 22.13365,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Erioderus pallens"
+    },
+    {
+      "lat": -33.9615,
+      "lng": 22.13273,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Allodapula"
+    },
+    {
+      "lat": -33.96173,
+      "lng": 22.13184,
+      "group": "Insecta",
+      "common_name": "Leprous Milkweed Locust",
+      "species": "Phymateus leprosus"
+    },
+    {
+      "lat": -33.96167,
+      "lng": 22.13231,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Xystrocera erosa"
+    },
+    {
+      "lat": -33.96134,
+      "lng": 22.13273,
+      "group": "Insecta",
+      "common_name": null,
+      "species": "Litopus latipes"
+    },
+    {
+      "lat": -33.96169,
+      "lng": 22.13246,
+      "group": "Insecta",
+      "common_name": "Cape Stick Insect",
+      "species": "Phalces brevis"
+    },
+    {
+      "lat": -33.9616,
+      "lng": 22.13253,
+      "group": "Insecta",
+      "common_name": "Torpedo Bug",
+      "species": "Siphanta acuta"
+    },
+    {
+      "lat": -33.96128,
+      "lng": 22.13305,
+      "group": "Insecta",
+      "common_name": "Eastern Dotted Border",
+      "species": "Mylothris agathina"
+    },
+    {
+      "lat": -33.96115,
+      "lng": 22.13269,
+      "group": "Insecta",
+      "common_name": "Leprous Milkweed Locust",
+      "species": "Phymateus leprosus"
     },
     {
       "lat": -34.04062,
